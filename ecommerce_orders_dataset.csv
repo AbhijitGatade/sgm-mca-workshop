@@ -1,0 +1,601 @@
+OrderID,OrderDate,CustomerID,Gender,Age,City,State,ProductCategory,Product,Quantity,UnitPrice,DiscountPct,PaymentMethod,Device,OrderStatus,ShippingDays
+ORD10001,2025-02-01,CUST1105,Female,40,Mysuru,Karnataka,Books,SQL Fundamentals,3,590,0,Credit Card,Mobile,Shipped,10.0
+ORD10002,2025-07-19,CUST1067,Female,21,Chennai,Tamil Nadu,Beauty,Perfume,1,1410,10,Debit Card,Mobile,Shipped,6.0
+ORD10003,2025-10-05,CUST1030,Male,39,Ahmedabad,Gujarat,Beauty,Sunscreen,1,420,15,Net Banking,Mobile,Delivered,1.0
+ORD10004,2025-06-18,CUST1020,Male,32,Mysuru,Karnataka,Fashion,T-Shirt,2,600,20,Debit Card,Mobile,Delivered,3.0
+ORD10005,2025-11-24,CUST1044,Male,45,Jaipur,Rajasthan,Books,Business Analytics,1,650,15,Debit Card,Desktop,Delivered,2.0
+ORD10006,2025-01-14,CUST1021,Female,36,Mysuru,Karnataka,Books,Business Analytics,1,740,15,Debit Card,Mobile,Delivered,7.0
+ORD10007,2025-05-07,CUST1066,Female,29,Nashik,Maharashtra,Home & Kitchen,Desk Lamp,3,860,0,UPI,Mobile,Delivered,5.0
+ORD10008,2025-12-30,CUST1100,Female,35,Hyderabad,Telangana,Home & Kitchen,Mixer Grinder,1,2990,0,Debit Card,Mobile,Shipped,9.0
+ORD10009,2025-07-01,CUST1105,Female,25,Hyderabad,Telangana,Electronics,Keyboard,1,1350,10,UPI,Mobile,Delivered,4.0
+ORD10010,2025-06-16,CUST1040,Male,29,Ahmedabad,Gujarat,Beauty,Moisturizer,2,500,5,UPI,Desktop,Delivered,8.0
+ORD10011,2025-10-23,CUST1087,Female,37,Kolhapur,Maharashtra,Fashion,Backpack,3,1270,10,Debit Card,Mobile,Delivered,9.0
+ORD10012,2025-10-15,CUST1007,Male,26,Pune,Maharashtra,Home & Kitchen,Desk Lamp,1,830,10,UPI,Desktop,Delivered,4.0
+ORD10013,2025-04-18,CUST1004,Male,35,Bengaluru,Karnataka,Home & Kitchen,Bedsheet Set,3,1190,10,Credit Card,Desktop,Delivered,5.0
+ORD10014,2025-12-15,CUST1050,Male,54,Mysuru,Karnataka,Home & Kitchen,Bedsheet Set,1,1410,20,UPI,Mobile,Delivered,5.0
+ORD10015,2025-03-31,CUST1099,Male,58,Delhi,Delhi,Electronics,USB-C Hub,1,1650,5,UPI,Mobile,Delivered,8.0
+ORD10016,2025-12-18,CUST1048,Male,45,Jaipur,Rajasthan,Fashion,Jeans,2,1430,20,UPI,Mobile,Shipped,3.0
+ORD10017,2025-02-03,CUST1113,Male,27,Kolkata,West Bengal,Fashion,Jacket,2,2710,15,Debit Card,Mobile,Cancelled,
+ORD10018,2025-09-30,CUST1001,Female,58,Delhi,Delhi,Electronics,Keyboard,1,1410,0,UPI,Mobile,Delivered,8.0
+ORD10019,2025-04-24,CUST1049,Male,59,Nashik,Maharashtra,Electronics,Keyboard,1,1170,5,UPI,Mobile,Delivered,10.0
+ORD10020,2025-09-11,CUST1063,Male,26,Kolkata,West Bengal,Fashion,T-Shirt,2,640,0,UPI,Desktop,Delivered,1.0
+ORD10021,2025-06-28,CUST1048,Female,59,Pune,Maharashtra,Fashion,Jeans,4,1360,10,Debit Card,Mobile,Delivered,8.0
+ORD10022,2025-12-19,CUST1028,Male,58,Mumbai,Maharashtra,Fashion,T-Shirt,1,640,0,UPI,Desktop,Delivered,3.0
+ORD10023,2025-07-13,CUST1140,Male,55,Bengaluru,Karnataka,Electronics,USB-C Hub,1,1470,10,Debit Card,Desktop,Delivered,3.0
+ORD10024,2025-03-28,CUST1127,Female,53,Nashik,Maharashtra,Electronics,Smart Watch,1,3610,0,Cash on Delivery,Mobile,Delivered,10.0
+ORD10025,2025-03-02,CUST1087,Female,24,Chennai,Tamil Nadu,Beauty,Face Wash,1,270,0,UPI,Mobile,Delivered,6.0
+ORD10026,2025-04-27,CUST1111,Male,55,Jaipur,Rajasthan,Fashion,Backpack,1,1130,5,UPI,Mobile,Delivered,10.0
+ORD10027,2025-05-17,CUST1135,Male,22,Mumbai,Maharashtra,Electronics,Smart Watch,1,3860,0,Cash on Delivery,Desktop,Delivered,3.0
+ORD10028,2025-10-12,CUST1093,Female,51,Hyderabad,Telangana,Books,Machine Learning Basics,2,910,20,Credit Card,Mobile,Delivered,7.0
+ORD10029,2025-02-21,CUST1025,Female,35,Mumbai,Maharashtra,Electronics,USB-C Hub,1,1470,5,Credit Card,Desktop,Delivered,3.0
+ORD10030,2025-12-01,CUST1116,Male,32,Delhi,Delhi,Beauty,Moisturizer,3,520,15,Credit Card,Mobile,Delivered,1.0
+ORD10031,2025-03-15,CUST1076,Female,55,Mumbai,Maharashtra,Books,Data Science Handbook,2,780,15,UPI,Desktop,Delivered,8.0
+ORD10032,2025-10-20,CUST1067,Male,51,Kolhapur,Maharashtra,Beauty,Face Wash,4,290,10,UPI,Mobile,Delivered,2.0
+ORD10033,2025-07-28,CUST1102,Male,40,Mumbai,Maharashtra,Home & Kitchen,Mixer Grinder,3,3330,10,Net Banking,Mobile,Delivered,8.0
+ORD10034,2025-08-29,CUST1139,Male,51,Mysuru,Karnataka,Electronics,Wireless Mouse,1,880,15,UPI,Mobile,Delivered,6.0
+ORD10035,2025-02-23,CUST1084,Female,36,Kolkata,West Bengal,Electronics,Bluetooth Headphones,2,2040,20,Cash on Delivery,Mobile,Cancelled,
+ORD10036,2025-11-05,CUST1143,Female,29,Kolkata,West Bengal,Fashion,Backpack,2,1110,10,Debit Card,Mobile,Delivered,9.0
+ORD10037,2025-12-20,CUST1069,Female,18,Jaipur,Rajasthan,Fashion,Backpack,4,1290,0,Net Banking,Desktop,Delivered,4.0
+ORD10038,2025-08-31,CUST1150,Male,23,Ahmedabad,Gujarat,Fashion,Backpack,1,1320,0,UPI,Mobile,Delivered,7.0
+ORD10039,2025-04-16,CUST1099,Female,18,Kolhapur,Maharashtra,Books,Machine Learning Basics,1,930,15,UPI,Desktop,Cancelled,
+ORD10040,2025-10-20,CUST1019,Male,51,Delhi,Delhi,Electronics,Wireless Mouse,3,730,5,UPI,Mobile,Cancelled,
+ORD10041,2025-06-13,CUST1024,Male,20,Chennai,Tamil Nadu,Books,Business Analytics,1,760,25,Debit Card,Mobile,Shipped,2.0
+ORD10042,2025-06-17,CUST1107,Female,33,Mumbai,Maharashtra,Home & Kitchen,Mixer Grinder,1,3680,10,Cash on Delivery,Mobile,Cancelled,
+ORD10043,2025-02-22,CUST1082,Male,30,Mysuru,Karnataka,Home & Kitchen,Mixer Grinder,2,3440,20,UPI,Mobile,Cancelled,
+ORD10044,2025-12-22,CUST1021,Female,22,Mysuru,Karnataka,Fashion,Jacket,1,2900,10,Credit Card,Mobile,Delivered,4.0
+ORD10045,2025-12-02,CUST1006,Female,38,Chennai,Tamil Nadu,Electronics,Keyboard,1,1330,10,Debit Card,Mobile,Delivered,5.0
+ORD10046,2025-05-06,CUST1083,Female,40,Nashik,Maharashtra,Home & Kitchen,Desk Lamp,1,910,15,Cash on Delivery,Desktop,Shipped,7.0
+ORD10047,2025-03-31,CUST1048,Male,34,Hyderabad,Telangana,Fashion,Backpack,1,1100,20,UPI,Mobile,Shipped,5.0
+ORD10048,2025-01-25,CUST1112,Female,36,Kolhapur,Maharashtra,Fashion,Sneakers,3,2450,0,Debit Card,Mobile,Delivered,9.0
+ORD10049,2025-06-14,CUST1116,Female,51,Kolkata,West Bengal,Fashion,Sneakers,2,2460,15,UPI,Mobile,Returned,7.0
+ORD10050,2025-06-02,CUST1126,Other,59,Pune,Maharashtra,Home & Kitchen,Bedsheet Set,3,1450,0,Credit Card,Mobile,Delivered,6.0
+ORD10051,2025-06-25,CUST1071,Female,31,Jaipur,Rajasthan,Electronics,Keyboard,4,1180,5,UPI,Mobile,Delivered,2.0
+ORD10052,2025-04-09,CUST1037,Male,54,Mysuru,Karnataka,Home & Kitchen,Desk Lamp,2,940,15,UPI,Mobile,Delivered,7.0
+ORD10053,2025-05-01,CUST1073,Male,47,Bengaluru,Karnataka,Home & Kitchen,Cookware Set,2,2420,10,Cash on Delivery,Mobile,Shipped,9.0
+ORD10054,2025-01-09,CUST1060,Male,45,Hyderabad,Telangana,Fashion,Jacket,1,2730,5,UPI,Desktop,Delivered,7.0
+ORD10055,2025-07-26,CUST1002,Female,25,Nashik,Maharashtra,Fashion,Sneakers,2,2790,10,Credit Card,Desktop,Delivered,8.0
+ORD10056,2025-08-16,CUST1118,Male,21,Delhi,Delhi,Beauty,Sunscreen,2,400,10,Debit Card,Tablet,Returned,2.0
+ORD10057,2025-12-21,CUST1113,Female,18,Nashik,Maharashtra,Beauty,Face Wash,1,320,10,Net Banking,Mobile,Delivered,2.0
+ORD10058,2025-08-26,CUST1013,Male,41,Bengaluru,Karnataka,Beauty,Moisturizer,4,540,0,Credit Card,Mobile,Shipped,9.0
+ORD10059,2025-08-28,CUST1117,Male,49,Delhi,Delhi,Electronics,Keyboard,3,1180,5,Debit Card,Desktop,Delivered,8.0
+ORD10060,2025-07-13,CUST1005,Female,48,Hyderabad,Telangana,Electronics,Keyboard,2,1240,20,UPI,Desktop,Delivered,9.0
+ORD10061,2025-02-11,CUST1042,Male,55,Chennai,Tamil Nadu,Fashion,Backpack,1,1170,15,Cash on Delivery,Tablet,Delivered,2.0
+ORD10062,2025-02-13,CUST1087,Other,54,Bengaluru,Karnataka,Fashion,Backpack,2,1180,20,Credit Card,Mobile,Delivered,8.0
+ORD10063,2025-07-22,CUST1003,Female,59,Mumbai,Maharashtra,Fashion,T-Shirt,1,590,25,Debit Card,Mobile,Delivered,7.0
+ORD10064,2025-07-24,CUST1049,Male,31,Ahmedabad,Gujarat,Fashion,Jeans,2,1540,15,UPI,Mobile,Delivered,6.0
+ORD10065,2025-01-01,CUST1043,Male,28,Pune,Maharashtra,Fashion,T-Shirt,3,600,10,Net Banking,Mobile,Shipped,8.0
+ORD10066,2025-06-21,CUST1028,Male,31,Ahmedabad,Gujarat,Books,SQL Fundamentals,2,610,10,Credit Card,Mobile,Shipped,2.0
+ORD10067,2025-01-19,CUST1037,Female,60,Pune,Maharashtra,Beauty,Perfume,2,1260,0,UPI,Mobile,Delivered,5.0
+ORD10068,2025-12-23,CUST1046,Female,27,Delhi,Delhi,Electronics,Keyboard,1,1200,20,UPI,Mobile,Delivered,5.0
+ORD10069,2025-07-21,CUST1118,Male,40,Nashik,Maharashtra,Fashion,T-Shirt,1,570,10,Debit Card,Mobile,Delivered,3.0
+ORD10070,2025-06-30,CUST1070,Male,26,Kolkata,West Bengal,Fashion,Jeans,1,1390,20,UPI,Mobile,Delivered,2.0
+ORD10071,2025-06-23,CUST1037,Male,27,Pune,Maharashtra,Electronics,Wireless Mouse,3,720,20,Debit Card,Mobile,Delivered,6.0
+ORD10072,2025-04-01,CUST1138,Female,59,Ahmedabad,Gujarat,Books,Machine Learning Basics,5,880,15,UPI,Desktop,Delivered,7.0
+ORD10073,2025-08-21,CUST1048,Female,55,Kolhapur,Maharashtra,Home & Kitchen,Water Bottle,1,450,0,Debit Card,Desktop,Delivered,1.0
+ORD10074,2025-02-23,CUST1090,Female,51,Nashik,Maharashtra,Books,Machine Learning Basics,2,840,10,Net Banking,Mobile,Cancelled,
+ORD10075,2025-12-29,CUST1059,Male,23,Hyderabad,Telangana,Electronics,Wireless Mouse,3,810,10,UPI,Mobile,Delivered,5.0
+ORD10076,2025-08-31,CUST1029,Male,18,Bengaluru,Karnataka,Fashion,Sneakers,1,2730,5,Debit Card,Mobile,Shipped,6.0
+ORD10077,2025-09-22,CUST1041,Other,50,Hyderabad,Telangana,Home & Kitchen,Water Bottle,1,510,0,Cash on Delivery,Mobile,Delivered,5.0
+ORD10078,2025-11-21,CUST1025,Female,47,Jaipur,Rajasthan,Electronics,Smart Watch,4,3290,5,Cash on Delivery,Desktop,Delivered,3.0
+ORD10079,2025-09-25,CUST1097,Male,34,Ahmedabad,Gujarat,Fashion,Jeans,2,1590,15,Credit Card,Mobile,Shipped,8.0
+ORD10080,2025-10-19,CUST1001,Male,26,Ahmedabad,Gujarat,Books,Machine Learning Basics,1,1000,10,Debit Card,Desktop,Delivered,7.0
+ORD10081,2025-08-11,CUST1058,Male,35,Bengaluru,Karnataka,Fashion,Jeans,4,1500,5,Credit Card,Mobile,Delivered,8.0
+ORD10082,2025-09-07,CUST1004,Female,59,Nashik,Maharashtra,Electronics,Wireless Mouse,1,850,20,UPI,Mobile,Delivered,10.0
+ORD10083,2025-06-20,CUST1020,Male,19,Mumbai,Maharashtra,Home & Kitchen,Mixer Grinder,4,3440,10,UPI,Mobile,Delivered,2.0
+ORD10084,2025-11-16,CUST1016,Other,60,Nashik,Maharashtra,Books,Data Science Handbook,4,780,0,UPI,Mobile,Cancelled,
+ORD10085,2025-05-27,CUST1082,Female,21,Ahmedabad,Gujarat,Electronics,Keyboard,1,1410,10,Debit Card,Mobile,Delivered,3.0
+ORD10086,2025-01-12,CUST1116,Female,43,Bengaluru,Karnataka,Fashion,Jacket,1,3070,0,UPI,Desktop,Delivered,10.0
+ORD10087,2025-03-09,CUST1037,Male,23,Bengaluru,Karnataka,Electronics,USB-C Hub,3,1460,10,UPI,Mobile,Delivered,9.0
+ORD10088,2025-01-02,CUST1117,Male,30,Kolkata,West Bengal,Electronics,Wireless Mouse,2,810,10,UPI,Mobile,Cancelled,
+ORD10089,2025-06-25,CUST1023,Male,25,Pune,Maharashtra,Beauty,Sunscreen,1,380,0,UPI,Desktop,Returned,1.0
+ORD10090,2025-06-19,CUST1080,Female,40,Mumbai,Maharashtra,Home & Kitchen,Water Bottle,5,540,15,Credit Card,Mobile,Delivered,9.0
+ORD10091,2025-01-19,CUST1009,Male,52,Hyderabad,Telangana,Fashion,Jacket,3,3010,5,Net Banking,Mobile,Delivered,3.0
+ORD10092,2025-12-29,CUST1132,Female,20,Hyderabad,Telangana,Electronics,USB-C Hub,1,1400,10,Credit Card,Desktop,Delivered,7.0
+ORD10093,2025-06-18,CUST1099,Male,43,Delhi,Delhi,Books,Data Science Handbook,4,830,0,Debit Card,Desktop,Delivered,6.0
+ORD10094,2025-11-22,CUST1042,Male,60,Nashik,Maharashtra,Fashion,T-Shirt,2,580,20,Credit Card,Desktop,Delivered,4.0
+ORD10095,2025-09-20,CUST1109,Female,57,Pune,Maharashtra,Home & Kitchen,Bedsheet Set,2,1270,10,Credit Card,Mobile,Delivered,9.0
+ORD10096,2025-08-28,CUST1046,Female,18,Pune,Maharashtra,Home & Kitchen,Mixer Grinder,1,3530,20,UPI,Mobile,Delivered,2.0
+ORD10097,2025-02-20,CUST1043,Male,47,Jaipur,Rajasthan,Fashion,T-Shirt,1,610,15,Net Banking,Mobile,Delivered,8.0
+ORD10098,2025-04-27,CUST1078,Male,35,Mumbai,Maharashtra,Home & Kitchen,Water Bottle,1,490,20,Debit Card,Mobile,Returned,2.0
+ORD10099,2025-04-28,CUST1106,Male,39,Nashik,Maharashtra,Books,Machine Learning Basics,1,860,20,Net Banking,Desktop,Delivered,10.0
+ORD10100,2025-10-07,CUST1016,Female,38,Kolkata,West Bengal,Books,Machine Learning Basics,1,940,5,UPI,Mobile,Delivered,4.0
+ORD10101,2025-10-25,CUST1086,Female,25,Chennai,Tamil Nadu,Electronics,Smart Watch,1,3760,20,UPI,Desktop,Shipped,7.0
+ORD10102,2025-12-31,CUST1142,Female,24,Mysuru,Karnataka,Fashion,T-Shirt,2,660,25,UPI,Mobile,Delivered,6.0
+ORD10103,2025-11-19,CUST1068,Male,22,Mysuru,Karnataka,Fashion,Backpack,1,1190,10,Credit Card,Desktop,Delivered,8.0
+ORD10104,2025-12-31,CUST1016,Male,22,Mumbai,Maharashtra,Beauty,Perfume,5,1260,10,Credit Card,Mobile,Delivered,4.0
+ORD10105,2025-10-15,CUST1136,Female,53,Nashik,Maharashtra,Fashion,Backpack,1,1280,15,Credit Card,Desktop,Shipped,3.0
+ORD10106,2025-02-05,CUST1047,Female,40,Ahmedabad,Gujarat,Beauty,Face Wash,1,270,10,Cash on Delivery,Mobile,Delivered,4.0
+ORD10107,2025-03-03,CUST1010,Male,55,Bengaluru,Karnataka,Books,SQL Fundamentals,2,590,0,Credit Card,Desktop,Delivered,6.0
+ORD10108,2025-07-04,CUST1108,Female,37,Kolhapur,Maharashtra,Books,Data Science Handbook,1,800,15,UPI,Mobile,Delivered,4.0
+ORD10109,2025-10-28,CUST1105,Female,60,Mumbai,Maharashtra,Electronics,Wireless Mouse,2,800,10,Cash on Delivery,Tablet,Delivered,10.0
+ORD10110,2025-03-22,CUST1142,Male,30,Chennai,Tamil Nadu,Electronics,Keyboard,2,1330,20,Debit Card,Mobile,Delivered,6.0
+ORD10111,2025-06-27,CUST1044,Male,36,Bengaluru,Karnataka,Home & Kitchen,Mixer Grinder,3,3380,10,UPI,Mobile,Delivered,2.0
+ORD10112,2025-09-04,CUST1055,Female,18,Chennai,Tamil Nadu,Home & Kitchen,Water Bottle,3,520,0,Cash on Delivery,Mobile,Delivered,9.0
+ORD10113,2025-01-22,CUST1072,Female,43,Mysuru,Karnataka,Beauty,Sunscreen,2,380,0,UPI,Mobile,Delivered,6.0
+ORD10114,2025-11-11,CUST1052,Female,33,Chennai,Tamil Nadu,Electronics,Wireless Mouse,1,770,10,UPI,Desktop,Delivered,1.0
+ORD10115,2025-02-09,CUST1069,Female,44,Jaipur,Rajasthan,Electronics,Keyboard,3,1380,15,Credit Card,Tablet,Delivered,5.0
+ORD10116,2025-04-29,CUST1013,Male,42,Mumbai,Maharashtra,Fashion,T-Shirt,1,670,10,Credit Card,Tablet,Cancelled,
+ORD10117,2025-06-21,CUST1020,Female,27,Bengaluru,Karnataka,Fashion,Jacket,1,3050,10,UPI,Mobile,Delivered,2.0
+ORD10118,2025-10-20,CUST1140,Female,51,Chennai,Tamil Nadu,Fashion,Jacket,1,2870,10,Debit Card,Mobile,Cancelled,
+ORD10119,2025-05-07,CUST1080,Female,22,Kolkata,West Bengal,Fashion,Jeans,2,1480,5,Credit Card,Desktop,Delivered,6.0
+ORD10120,2025-12-05,CUST1016,Female,46,Kolkata,West Bengal,Books,Data Science Handbook,4,840,20,Credit Card,Mobile,Delivered,7.0
+ORD10121,2025-07-25,CUST1051,Male,49,Ahmedabad,Gujarat,Home & Kitchen,Mixer Grinder,2,3310,0,Cash on Delivery,Mobile,Delivered,9.0
+ORD10122,2025-07-26,CUST1101,Male,24,Ahmedabad,Gujarat,Fashion,Jacket,2,2850,25,Net Banking,Desktop,Delivered,9.0
+ORD10123,2025-11-17,CUST1018,Male,22,Kolkata,West Bengal,Home & Kitchen,Mixer Grinder,2,3380,25,Debit Card,Mobile,Delivered,10.0
+ORD10124,2025-02-13,CUST1034,Female,54,Pune,Maharashtra,Fashion,Jeans,1,1640,0,Credit Card,Mobile,Shipped,5.0
+ORD10125,2025-09-01,CUST1119,Female,44,Chennai,Tamil Nadu,Electronics,USB-C Hub,1,1520,5,UPI,Mobile,Delivered,5.0
+ORD10126,2025-12-12,CUST1034,Other,52,Hyderabad,Telangana,Electronics,Bluetooth Headphones,1,2090,20,Debit Card,Mobile,Delivered,2.0
+ORD10127,2025-07-15,CUST1072,Female,59,Kolhapur,Maharashtra,Electronics,Smart Watch,2,3380,20,UPI,Desktop,Returned,8.0
+ORD10128,2025-01-22,CUST1141,Male,24,Nashik,Maharashtra,Electronics,Keyboard,4,1330,10,Credit Card,Mobile,Shipped,2.0
+ORD10129,2025-03-11,CUST1030,Female,59,Jaipur,Rajasthan,Fashion,Jacket,3,2950,20,Net Banking,Desktop,Delivered,4.0
+ORD10130,2025-10-18,CUST1059,Male,41,Kolkata,West Bengal,Electronics,Keyboard,5,1370,10,Credit Card,Mobile,Delivered,3.0
+ORD10131,2025-02-02,CUST1086,Female,51,Pune,Maharashtra,Fashion,Jeans,4,1550,0,UPI,Mobile,Delivered,3.0
+ORD10132,2025-07-08,CUST1131,Female,60,Bengaluru,Karnataka,Electronics,Keyboard,1,1210,0,UPI,Mobile,Cancelled,
+ORD10133,2025-10-18,CUST1031,Male,55,Hyderabad,Telangana,Beauty,Moisturizer,3,550,5,UPI,Mobile,Delivered,7.0
+ORD10134,2025-04-29,CUST1116,Male,36,Kolkata,West Bengal,Fashion,Backpack,1,1250,15,Credit Card,Mobile,Delivered,2.0
+ORD10135,2025-10-06,CUST1029,Female,43,Kolhapur,Maharashtra,Books,Machine Learning Basics,2,910,10,Net Banking,Mobile,Cancelled,
+ORD10136,2025-06-03,CUST1111,Female,43,Kolkata,West Bengal,Fashion,Sneakers,2,2280,25,Credit Card,Desktop,Delivered,3.0
+ORD10137,2025-10-28,CUST1113,Female,51,Jaipur,Rajasthan,Electronics,Smart Watch,2,3810,10,UPI,Mobile,Delivered,8.0
+ORD10138,2025-05-16,CUST1095,Male,52,Delhi,Delhi,Beauty,Perfume,2,1300,5,Debit Card,Mobile,Delivered,4.0
+ORD10139,2025-09-30,CUST1110,Female,29,Pune,Maharashtra,Home & Kitchen,Mixer Grinder,4,3080,5,UPI,Mobile,Cancelled,
+ORD10140,2025-11-02,CUST1027,Female,51,Jaipur,Rajasthan,Beauty,Perfume,1,1250,5,UPI,Mobile,Delivered,5.0
+ORD10141,2025-03-29,CUST1118,Male,22,Mumbai,Maharashtra,Home & Kitchen,Mixer Grinder,1,3560,5,Credit Card,Mobile,Delivered,9.0
+ORD10142,2025-11-29,CUST1113,Female,25,Bengaluru,Karnataka,Fashion,Jeans,1,1490,5,Credit Card,Mobile,Delivered,3.0
+ORD10143,2025-08-18,CUST1097,Male,44,Kolkata,West Bengal,Books,Python Programming,2,710,20,Cash on Delivery,Mobile,Delivered,10.0
+ORD10144,2025-06-21,CUST1075,Female,37,Mumbai,Maharashtra,Electronics,USB-C Hub,2,1620,0,UPI,Desktop,Delivered,6.0
+ORD10145,2025-02-13,CUST1134,Female,23,Kolkata,West Bengal,Books,SQL Fundamentals,1,570,20,UPI,Mobile,Shipped,5.0
+ORD10146,2025-09-30,CUST1009,Male,50,Kolhapur,Maharashtra,Fashion,Jeans,3,1570,5,UPI,Desktop,Delivered,5.0
+ORD10147,2025-04-20,CUST1102,Male,36,Ahmedabad,Gujarat,Electronics,Keyboard,1,1440,5,Credit Card,Mobile,Delivered,3.0
+ORD10148,2025-07-31,CUST1057,Male,54,Jaipur,Rajasthan,Electronics,USB-C Hub,1,1540,25,UPI,Mobile,Delivered,3.0
+ORD10149,2025-02-21,CUST1060,Male,24,Jaipur,Rajasthan,Home & Kitchen,Desk Lamp,1,850,10,Credit Card,Desktop,Delivered,4.0
+ORD10150,2025-03-02,CUST1062,Female,28,Delhi,Delhi,Home & Kitchen,Desk Lamp,1,950,15,UPI,Mobile,Returned,10.0
+ORD10151,2025-03-28,CUST1044,Male,27,Kolhapur,Maharashtra,Electronics,Wireless Mouse,3,770,5,UPI,Mobile,Delivered,10.0
+ORD10152,2025-05-28,CUST1128,Female,29,Bengaluru,Karnataka,Beauty,Sunscreen,1,420,15,UPI,Desktop,Delivered,1.0
+ORD10153,2025-07-10,CUST1008,Male,41,Ahmedabad,Gujarat,Books,Data Science Handbook,2,910,0,Cash on Delivery,Desktop,Delivered,4.0
+ORD10154,2025-03-10,CUST1080,Male,19,Mysuru,Karnataka,Books,Machine Learning Basics,2,870,0,UPI,Mobile,Shipped,9.0
+ORD10155,2025-10-31,CUST1119,Male,52,Hyderabad,Telangana,Fashion,Sneakers,2,2620,10,UPI,Desktop,Delivered,3.0
+ORD10156,2025-02-27,CUST1148,Female,33,Delhi,Delhi,Beauty,Face Wash,1,330,0,Credit Card,Desktop,Cancelled,
+ORD10157,2025-10-15,CUST1092,Male,60,Hyderabad,Telangana,Fashion,Backpack,1,1280,5,Debit Card,Mobile,Delivered,10.0
+ORD10158,2025-03-22,CUST1049,Male,42,Mysuru,Karnataka,Electronics,Keyboard,1,1270,20,UPI,Mobile,Delivered,5.0
+ORD10159,2025-10-01,CUST1079,Male,55,Bengaluru,Karnataka,Electronics,Keyboard,3,1230,10,Cash on Delivery,Mobile,Delivered,8.0
+ORD10160,2025-12-16,CUST1017,Male,45,Bengaluru,Karnataka,Electronics,Bluetooth Headphones,2,2010,10,Debit Card,Mobile,Delivered,1.0
+ORD10161,2025-05-08,CUST1020,Other,24,Mumbai,Maharashtra,Books,Machine Learning Basics,4,990,5,UPI,Mobile,Delivered,2.0
+ORD10162,2025-01-27,CUST1014,Female,21,Bengaluru,Karnataka,Electronics,Wireless Mouse,3,820,15,Debit Card,Desktop,Returned,4.0
+ORD10163,2025-09-18,CUST1106,Male,32,Kolkata,West Bengal,Home & Kitchen,Desk Lamp,1,970,5,UPI,Mobile,Delivered,8.0
+ORD10164,2025-09-08,CUST1133,Male,21,Kolkata,West Bengal,Fashion,Jacket,1,2650,15,Cash on Delivery,Mobile,Shipped,10.0
+ORD10165,2025-07-22,CUST1067,Male,44,Bengaluru,Karnataka,Fashion,Sneakers,1,2630,15,Debit Card,Mobile,Delivered,8.0
+ORD10166,2025-02-01,CUST1050,Male,36,Mysuru,Karnataka,Fashion,Sneakers,1,2710,10,Cash on Delivery,Mobile,Delivered,6.0
+ORD10167,2025-12-05,CUST1144,Male,40,Delhi,Delhi,Home & Kitchen,Bedsheet Set,2,1190,10,Credit Card,Desktop,Delivered,4.0
+ORD10168,2025-12-18,CUST1089,Female,25,Kolkata,West Bengal,Fashion,Sneakers,1,2250,10,Cash on Delivery,Desktop,Delivered,8.0
+ORD10169,2025-02-26,CUST1146,Male,25,Kolkata,West Bengal,Home & Kitchen,Mixer Grinder,1,3430,10,Debit Card,Mobile,Cancelled,
+ORD10170,2025-06-29,CUST1128,Other,52,Hyderabad,Telangana,Beauty,Hair Serum,1,570,5,Debit Card,Tablet,Delivered,3.0
+ORD10171,2025-09-21,CUST1129,Male,31,Hyderabad,Telangana,Beauty,Face Wash,2,320,5,Credit Card,Tablet,Delivered,3.0
+ORD10172,2025-12-17,CUST1041,Female,45,Ahmedabad,Gujarat,Beauty,Hair Serum,2,610,10,Credit Card,Desktop,Shipped,6.0
+ORD10173,2025-06-06,CUST1029,Male,60,Nashik,Maharashtra,Fashion,Sneakers,1,2670,10,UPI,Mobile,Delivered,5.0
+ORD10174,2025-09-08,CUST1010,Female,57,Chennai,Tamil Nadu,Electronics,Bluetooth Headphones,1,2170,0,Debit Card,Mobile,Delivered,6.0
+ORD10175,2025-08-17,CUST1134,Female,41,Mumbai,Maharashtra,Fashion,Jeans,4,1530,0,UPI,Mobile,Shipped,2.0
+ORD10176,2025-11-15,CUST1075,Female,57,Chennai,Tamil Nadu,Books,Python Programming,1,620,0,UPI,Desktop,Returned,5.0
+ORD10177,2025-04-01,CUST1092,Male,40,Mysuru,Karnataka,Electronics,Bluetooth Headphones,2,1840,10,Debit Card,Mobile,Delivered,9.0
+ORD10178,2025-03-01,CUST1063,Female,24,Kolhapur,Maharashtra,Electronics,Keyboard,4,1230,20,UPI,Desktop,Delivered,9.0
+ORD10179,2025-09-19,CUST1146,Male,28,Mumbai,Maharashtra,Beauty,Sunscreen,2,370,20,Debit Card,Mobile,Delivered,10.0
+ORD10180,2025-08-30,CUST1111,Female,48,Hyderabad,Telangana,Fashion,Backpack,3,1200,10,UPI,Tablet,Delivered,8.0
+ORD10181,2025-05-18,CUST1033,Male,43,Bengaluru,Karnataka,Books,Python Programming,2,620,20,Credit Card,Desktop,Delivered,10.0
+ORD10182,2025-02-15,CUST1039,Male,45,Chennai,Tamil Nadu,Electronics,Smart Watch,1,3220,15,UPI,Mobile,Cancelled,
+ORD10183,2025-10-03,CUST1077,Male,32,Jaipur,Rajasthan,Fashion,Jacket,2,3040,10,Net Banking,Mobile,Delivered,2.0
+ORD10184,2025-06-28,CUST1041,Male,24,Delhi,Delhi,Beauty,Face Wash,1,290,0,Credit Card,Mobile,Delivered,6.0
+ORD10185,2025-01-12,CUST1046,Male,34,Mysuru,Karnataka,Fashion,Sneakers,1,2260,5,Credit Card,Mobile,Delivered,8.0
+ORD10186,2025-07-13,CUST1022,Male,18,Ahmedabad,Gujarat,Fashion,Jacket,1,2780,0,Cash on Delivery,Desktop,Delivered,4.0
+ORD10187,2025-10-06,CUST1116,Male,51,Kolhapur,Maharashtra,Home & Kitchen,Mixer Grinder,4,3680,0,Credit Card,Mobile,Delivered,6.0
+ORD10188,2025-12-27,CUST1012,Male,37,Pune,Maharashtra,Fashion,T-Shirt,1,600,25,Credit Card,Mobile,Delivered,3.0
+ORD10189,2025-04-08,CUST1007,Female,21,Kolkata,West Bengal,Beauty,Face Wash,4,300,25,UPI,Mobile,Delivered,8.0
+ORD10190,2025-04-13,CUST1130,Male,34,Pune,Maharashtra,Fashion,Jacket,5,2630,5,UPI,Mobile,Shipped,6.0
+ORD10191,2025-03-08,CUST1056,Female,29,Mysuru,Karnataka,Home & Kitchen,Water Bottle,1,530,10,Credit Card,Desktop,Delivered,1.0
+ORD10192,2025-11-25,CUST1112,Male,19,Mumbai,Maharashtra,Electronics,Smart Watch,1,3330,15,UPI,Desktop,Delivered,10.0
+ORD10193,2025-09-17,CUST1103,Female,60,Pune,Maharashtra,Home & Kitchen,Cookware Set,1,2230,10,UPI,Mobile,Delivered,4.0
+ORD10194,2025-04-07,CUST1142,Female,22,Chennai,Tamil Nadu,Beauty,Face Wash,1,270,5,UPI,Mobile,Delivered,5.0
+ORD10195,2025-04-30,CUST1091,Female,19,Bengaluru,Karnataka,Fashion,Jeans,3,1680,20,Credit Card,Mobile,Delivered,10.0
+ORD10196,2025-10-07,CUST1072,Female,56,Mumbai,Maharashtra,Books,Data Science Handbook,3,920,5,Net Banking,Mobile,Shipped,10.0
+ORD10197,2025-02-04,CUST1021,Male,19,Mumbai,Maharashtra,Books,Machine Learning Basics,3,930,20,UPI,Mobile,Delivered,10.0
+ORD10198,2025-06-13,CUST1146,Female,34,Chennai,Tamil Nadu,Electronics,Smart Watch,3,3360,20,Credit Card,Mobile,Delivered,8.0
+ORD10199,2025-04-04,CUST1008,Female,24,Mysuru,Karnataka,Fashion,Sneakers,2,2480,20,UPI,Tablet,Delivered,1.0
+ORD10200,2025-11-02,CUST1139,Female,40,Hyderabad,Telangana,Beauty,Perfume,3,1340,5,Net Banking,Mobile,Delivered,4.0
+ORD10201,2025-01-22,CUST1028,Female,53,Nashik,Maharashtra,Books,Business Analytics,2,690,15,UPI,Desktop,Delivered,3.0
+ORD10202,2025-04-28,CUST1051,Female,48,Nashik,Maharashtra,Electronics,Keyboard,1,1200,25,Credit Card,Desktop,Delivered,3.0
+ORD10203,2025-02-02,CUST1088,Male,57,Kolkata,West Bengal,Beauty,Sunscreen,1,390,10,Credit Card,Mobile,Delivered,6.0
+ORD10204,2025-09-15,CUST1089,Male,19,Mysuru,Karnataka,Electronics,Keyboard,1,1360,0,Net Banking,Desktop,Delivered,5.0
+ORD10205,2025-04-27,CUST1131,Female,41,Ahmedabad,Gujarat,Electronics,Keyboard,1,1270,5,Credit Card,Mobile,Delivered,7.0
+ORD10206,2025-05-22,CUST1104,Male,40,Nashik,Maharashtra,Home & Kitchen,Water Bottle,1,510,25,Credit Card,Desktop,Delivered,10.0
+ORD10207,2025-06-06,CUST1081,Female,60,Delhi,Delhi,Electronics,USB-C Hub,1,1530,0,Debit Card,Mobile,Delivered,1.0
+ORD10208,2025-08-18,CUST1067,Male,50,Chennai,Tamil Nadu,Books,SQL Fundamentals,3,500,10,UPI,Desktop,Delivered,8.0
+ORD10209,2025-03-10,CUST1106,Female,48,Mumbai,Maharashtra,Fashion,Backpack,1,1310,15,UPI,Mobile,Delivered,2.0
+ORD10210,2025-08-11,CUST1091,Female,30,Chennai,Tamil Nadu,Home & Kitchen,Cookware Set,2,2000,0,Debit Card,Desktop,Delivered,4.0
+ORD10211,2025-06-27,CUST1014,Male,31,Kolhapur,Maharashtra,Fashion,Backpack,1,1240,20,Net Banking,Mobile,Delivered,4.0
+ORD10212,2025-05-09,CUST1042,Male,25,Jaipur,Rajasthan,Electronics,Bluetooth Headphones,2,2200,0,UPI,Mobile,Delivered,8.0
+ORD10213,2025-12-26,CUST1019,Male,26,Bengaluru,Karnataka,Electronics,Wireless Mouse,2,820,10,Cash on Delivery,Mobile,Delivered,8.0
+ORD10214,2025-11-13,CUST1084,Female,42,Kolhapur,Maharashtra,Home & Kitchen,Bedsheet Set,1,1190,15,UPI,Desktop,Delivered,1.0
+ORD10215,2025-11-01,CUST1046,Female,19,Delhi,Delhi,Books,Python Programming,3,620,10,Credit Card,Desktop,Delivered,9.0
+ORD10216,2025-12-28,CUST1086,Female,53,Ahmedabad,Gujarat,Fashion,Sneakers,1,2740,15,Debit Card,Mobile,Delivered,9.0
+ORD10217,2025-07-10,CUST1065,Female,32,Bengaluru,Karnataka,Fashion,Sneakers,1,2450,0,Cash on Delivery,Mobile,Delivered,6.0
+ORD10218,2025-11-06,CUST1066,Female,24,Kolkata,West Bengal,Home & Kitchen,Mixer Grinder,1,3520,25,UPI,Desktop,Delivered,2.0
+ORD10219,2025-10-03,CUST1085,Male,18,Bengaluru,Karnataka,Home & Kitchen,Mixer Grinder,5,3160,5,UPI,Mobile,Delivered,7.0
+ORD10220,2025-10-02,CUST1059,Female,52,Delhi,Delhi,Books,Business Analytics,2,700,5,Net Banking,Desktop,Cancelled,
+ORD10221,2025-12-02,CUST1074,Female,34,Mysuru,Karnataka,Beauty,Sunscreen,2,370,20,UPI,Mobile,Delivered,3.0
+ORD10222,2025-12-05,CUST1109,Female,20,Pune,Maharashtra,Books,Machine Learning Basics,2,960,20,Debit Card,Mobile,Cancelled,
+ORD10223,2025-09-12,CUST1009,Male,43,Kolkata,West Bengal,Fashion,Backpack,1,1280,25,UPI,Mobile,Returned,7.0
+ORD10224,2025-07-28,CUST1073,Male,35,Ahmedabad,Gujarat,Fashion,Sneakers,2,2610,15,Debit Card,Desktop,Delivered,8.0
+ORD10225,2025-08-10,CUST1016,Male,29,Mumbai,Maharashtra,Home & Kitchen,Desk Lamp,3,940,0,Debit Card,Mobile,Delivered,1.0
+ORD10226,2025-08-05,CUST1045,Female,32,Bengaluru,Karnataka,Books,SQL Fundamentals,3,580,10,Credit Card,Mobile,Delivered,8.0
+ORD10227,2025-05-17,CUST1058,Female,39,Pune,Maharashtra,Electronics,Wireless Mouse,1,780,15,Credit Card,Desktop,Cancelled,
+ORD10228,2025-11-25,CUST1144,Female,26,Pune,Maharashtra,Books,Business Analytics,4,790,10,Credit Card,Mobile,Delivered,1.0
+ORD10229,2025-08-17,CUST1103,Male,39,Mysuru,Karnataka,Books,SQL Fundamentals,1,500,20,Net Banking,Mobile,Delivered,9.0
+ORD10230,2025-11-15,CUST1018,Female,48,Mysuru,Karnataka,Home & Kitchen,Cookware Set,3,2050,5,Credit Card,Mobile,Delivered,3.0
+ORD10231,2025-10-09,CUST1094,Male,36,Hyderabad,Telangana,Electronics,Bluetooth Headphones,4,2200,20,Debit Card,Mobile,Delivered,2.0
+ORD10232,2025-01-13,CUST1144,Male,25,Delhi,Delhi,Home & Kitchen,Bedsheet Set,1,1170,10,Credit Card,Mobile,Delivered,8.0
+ORD10233,2025-11-20,CUST1057,Male,37,Kolhapur,Maharashtra,Fashion,Jacket,1,2700,10,Credit Card,Mobile,Delivered,2.0
+ORD10234,2025-12-29,CUST1004,Female,28,Nashik,Maharashtra,Beauty,Moisturizer,1,520,15,Debit Card,Mobile,Delivered,5.0
+ORD10235,2025-09-23,CUST1015,Male,21,Bengaluru,Karnataka,Home & Kitchen,Water Bottle,1,510,15,Cash on Delivery,Mobile,Delivered,10.0
+ORD10236,2025-12-06,CUST1019,Male,34,Delhi,Delhi,Home & Kitchen,Water Bottle,3,460,5,UPI,Mobile,Shipped,1.0
+ORD10237,2025-02-01,CUST1061,Male,45,Pune,Maharashtra,Fashion,Jeans,2,1390,5,Cash on Delivery,Mobile,Delivered,9.0
+ORD10238,2025-06-09,CUST1062,Male,40,Kolkata,West Bengal,Fashion,Jacket,3,2540,0,Debit Card,Mobile,Returned,5.0
+ORD10239,2025-12-03,CUST1123,Male,31,Bengaluru,Karnataka,Home & Kitchen,Mixer Grinder,1,3330,5,Cash on Delivery,Desktop,Cancelled,
+ORD10240,2025-11-17,CUST1053,Male,27,Bengaluru,Karnataka,Beauty,Perfume,2,1290,10,UPI,Mobile,Returned,7.0
+ORD10241,2025-07-01,CUST1082,Male,45,Chennai,Tamil Nadu,Electronics,Bluetooth Headphones,1,2000,5,Cash on Delivery,Mobile,Cancelled,
+ORD10242,2025-04-15,CUST1130,Female,53,Jaipur,Rajasthan,Books,Machine Learning Basics,2,970,15,Cash on Delivery,Tablet,Delivered,9.0
+ORD10243,2025-01-25,CUST1068,Male,26,Jaipur,Rajasthan,Fashion,Jeans,2,1380,5,Cash on Delivery,Mobile,Delivered,4.0
+ORD10244,2025-07-25,CUST1121,Male,44,Kolhapur,Maharashtra,Fashion,Sneakers,2,2510,10,Credit Card,Mobile,Delivered,1.0
+ORD10245,2025-02-14,CUST1071,Male,47,Hyderabad,Telangana,Fashion,Jeans,1,1610,20,UPI,Mobile,Delivered,8.0
+ORD10246,2025-09-28,CUST1101,Female,38,Delhi,Delhi,Fashion,Backpack,4,1180,20,Net Banking,Desktop,Delivered,6.0
+ORD10247,2025-12-11,CUST1059,Male,54,Jaipur,Rajasthan,Electronics,Keyboard,2,1280,15,Debit Card,Mobile,Delivered,7.0
+ORD10248,2025-07-23,CUST1097,Other,21,Kolhapur,Maharashtra,Beauty,Moisturizer,1,460,20,UPI,Mobile,Delivered,3.0
+ORD10249,2025-07-08,CUST1077,Male,28,Mumbai,Maharashtra,Beauty,Sunscreen,1,370,15,Cash on Delivery,Mobile,Delivered,4.0
+ORD10250,2025-09-16,CUST1045,Male,19,Ahmedabad,Gujarat,Fashion,Sneakers,1,2500,5,Credit Card,Desktop,Delivered,4.0
+ORD10251,2025-07-14,CUST1027,Male,55,Pune,Maharashtra,Home & Kitchen,Cookware Set,3,2080,5,Credit Card,Mobile,Shipped,4.0
+ORD10252,2025-02-09,CUST1013,Male,35,Delhi,Delhi,Electronics,Wireless Mouse,3,840,15,Credit Card,Mobile,Shipped,8.0
+ORD10253,2025-01-10,CUST1011,Male,39,Pune,Maharashtra,Beauty,Perfume,2,1410,25,UPI,Desktop,Delivered,5.0
+ORD10254,2025-08-08,CUST1054,Male,41,Mumbai,Maharashtra,Beauty,Face Wash,1,280,0,UPI,Mobile,Delivered,6.0
+ORD10255,2025-03-29,CUST1104,Male,42,Kolhapur,Maharashtra,Fashion,Jeans,1,1620,0,Debit Card,Tablet,Delivered,10.0
+ORD10256,2025-11-07,CUST1053,Male,50,Hyderabad,Telangana,Books,Python Programming,5,660,0,Debit Card,Mobile,Delivered,8.0
+ORD10257,2025-10-19,CUST1028,Female,18,Nashik,Maharashtra,Electronics,USB-C Hub,3,1580,0,UPI,Mobile,Delivered,1.0
+ORD10258,2025-02-09,CUST1139,Female,47,Chennai,Tamil Nadu,Fashion,Backpack,1,1330,25,Debit Card,Mobile,Delivered,7.0
+ORD10259,2025-02-17,CUST1034,Female,41,Jaipur,Rajasthan,Electronics,Keyboard,3,1360,15,Debit Card,Mobile,Delivered,5.0
+ORD10260,2025-05-19,CUST1065,Female,50,Mumbai,Maharashtra,Fashion,Backpack,1,1230,5,UPI,Desktop,Shipped,3.0
+ORD10261,2025-04-24,CUST1123,Female,41,Bengaluru,Karnataka,Fashion,Backpack,4,1250,10,Debit Card,Mobile,Delivered,8.0
+ORD10262,2025-07-11,CUST1016,Female,53,Hyderabad,Telangana,Fashion,Backpack,1,1230,20,UPI,Mobile,Delivered,2.0
+ORD10263,2025-12-03,CUST1018,Female,23,Mumbai,Maharashtra,Fashion,T-Shirt,1,610,0,UPI,Mobile,Delivered,3.0
+ORD10264,2025-05-01,CUST1034,Female,39,Nashik,Maharashtra,Home & Kitchen,Water Bottle,1,460,0,Net Banking,Mobile,Delivered,10.0
+ORD10265,2025-05-24,CUST1147,Female,55,Kolkata,West Bengal,Home & Kitchen,Bedsheet Set,1,1280,20,UPI,Tablet,Delivered,7.0
+ORD10266,2025-08-05,CUST1009,Male,34,Chennai,Tamil Nadu,Fashion,Backpack,2,1120,10,Debit Card,Mobile,Returned,6.0
+ORD10267,2025-11-17,CUST1006,Male,51,Kolhapur,Maharashtra,Electronics,Keyboard,1,1220,15,UPI,Mobile,Shipped,10.0
+ORD10268,2025-05-05,CUST1105,Male,42,Chennai,Tamil Nadu,Home & Kitchen,Bedsheet Set,2,1420,15,Credit Card,Mobile,Delivered,3.0
+ORD10269,2025-02-26,CUST1148,Female,23,Kolhapur,Maharashtra,Electronics,Keyboard,1,1250,10,UPI,Desktop,Delivered,9.0
+ORD10270,2025-02-04,CUST1117,Female,38,Ahmedabad,Gujarat,Beauty,Perfume,2,1270,0,UPI,Mobile,Delivered,10.0
+ORD10271,2025-11-29,CUST1016,Male,22,Jaipur,Rajasthan,Beauty,Face Wash,2,290,5,Credit Card,Mobile,Returned,3.0
+ORD10272,2025-04-06,CUST1140,Male,35,Chennai,Tamil Nadu,Fashion,T-Shirt,2,630,15,Cash on Delivery,Mobile,Delivered,9.0
+ORD10273,2025-03-12,CUST1010,Female,39,Pune,Maharashtra,Fashion,Backpack,2,1120,10,Cash on Delivery,Desktop,Delivered,1.0
+ORD10274,2025-01-19,CUST1071,Male,23,Hyderabad,Telangana,Fashion,Jacket,5,2580,20,Debit Card,Mobile,Delivered,3.0
+ORD10275,2025-08-28,CUST1089,Female,32,Pune,Maharashtra,Books,Python Programming,3,630,20,Cash on Delivery,Desktop,Delivered,1.0
+ORD10276,2025-04-01,CUST1014,Female,36,Delhi,Delhi,Fashion,Jacket,1,2980,10,Credit Card,Mobile,Cancelled,
+ORD10277,2025-04-08,CUST1001,Female,43,Bengaluru,Karnataka,Electronics,Bluetooth Headphones,3,1830,5,UPI,Tablet,Shipped,2.0
+ORD10278,2025-01-02,CUST1087,Female,45,Ahmedabad,Gujarat,Home & Kitchen,Desk Lamp,4,960,10,Debit Card,Tablet,Delivered,2.0
+ORD10279,2025-12-02,CUST1031,Female,56,Delhi,Delhi,Home & Kitchen,Bedsheet Set,2,1390,10,Credit Card,Mobile,Delivered,2.0
+ORD10280,2025-04-09,CUST1121,Female,37,Hyderabad,Telangana,Electronics,Wireless Mouse,3,780,10,Credit Card,Mobile,Delivered,2.0
+ORD10281,2025-01-06,CUST1011,Male,53,Nashik,Maharashtra,Fashion,Backpack,3,1320,5,Debit Card,Mobile,Returned,8.0
+ORD10282,2025-02-11,CUST1046,Male,51,Kolhapur,Maharashtra,Electronics,Bluetooth Headphones,1,1890,10,Credit Card,Desktop,Delivered,4.0
+ORD10283,2025-11-07,CUST1020,Female,38,Kolhapur,Maharashtra,Beauty,Hair Serum,1,590,5,UPI,Tablet,Returned,3.0
+ORD10284,2025-10-05,CUST1009,Female,47,Delhi,Delhi,Beauty,Face Wash,2,280,20,UPI,Mobile,Delivered,4.0
+ORD10285,2025-06-14,CUST1023,Male,24,Mumbai,Maharashtra,Home & Kitchen,Desk Lamp,1,860,0,UPI,Mobile,Delivered,8.0
+ORD10286,2025-03-12,CUST1038,Male,23,Delhi,Delhi,Electronics,Smart Watch,4,3480,20,UPI,Mobile,Delivered,3.0
+ORD10287,2025-11-04,CUST1011,Female,51,Hyderabad,Telangana,Books,SQL Fundamentals,1,520,25,UPI,Desktop,Delivered,5.0
+ORD10288,2025-09-17,CUST1045,Female,25,Mumbai,Maharashtra,Books,SQL Fundamentals,2,540,0,UPI,Mobile,Shipped,1.0
+ORD10289,2025-12-01,CUST1117,Male,60,Jaipur,Rajasthan,Electronics,Wireless Mouse,1,840,10,Debit Card,Mobile,Delivered,1.0
+ORD10290,2025-08-09,CUST1099,Male,46,Jaipur,Rajasthan,Electronics,Wireless Mouse,5,840,0,Cash on Delivery,Mobile,Returned,7.0
+ORD10291,2025-12-09,CUST1123,Female,39,Chennai,Tamil Nadu,Fashion,T-Shirt,1,550,15,Cash on Delivery,Mobile,Delivered,6.0
+ORD10292,2025-01-10,CUST1073,Male,48,Chennai,Tamil Nadu,Electronics,Bluetooth Headphones,1,2040,0,UPI,Desktop,Delivered,6.0
+ORD10293,2025-12-01,CUST1079,Female,57,Jaipur,Rajasthan,Beauty,Perfume,1,1190,0,UPI,Mobile,Delivered,2.0
+ORD10294,2025-08-04,CUST1128,Female,50,Kolkata,West Bengal,Books,SQL Fundamentals,1,530,5,UPI,Desktop,Delivered,1.0
+ORD10295,2025-02-20,CUST1148,Female,47,Kolhapur,Maharashtra,Home & Kitchen,Desk Lamp,2,900,10,UPI,Mobile,Shipped,4.0
+ORD10296,2025-02-18,CUST1037,Female,30,Mumbai,Maharashtra,Electronics,Wireless Mouse,1,880,10,Cash on Delivery,Mobile,Returned,2.0
+ORD10297,2025-05-07,CUST1092,Male,55,Nashik,Maharashtra,Home & Kitchen,Mixer Grinder,5,3370,5,Credit Card,Mobile,Shipped,3.0
+ORD10298,2025-04-23,CUST1030,Female,19,Jaipur,Rajasthan,Electronics,Keyboard,2,1190,10,UPI,Mobile,Delivered,5.0
+ORD10299,2025-12-14,CUST1141,Male,59,Bengaluru,Karnataka,Books,Python Programming,2,690,15,Cash on Delivery,Mobile,Delivered,5.0
+ORD10300,2025-02-08,CUST1072,Female,19,Kolkata,West Bengal,Fashion,Sneakers,1,2350,10,Debit Card,Mobile,Delivered,1.0
+ORD10301,2025-05-09,CUST1110,Male,42,Mysuru,Karnataka,Fashion,T-Shirt,2,670,15,Credit Card,Mobile,Delivered,2.0
+ORD10302,2025-04-27,CUST1131,Male,60,Mysuru,Karnataka,Beauty,Face Wash,1,270,0,Debit Card,Mobile,Delivered,2.0
+ORD10303,2025-07-19,CUST1066,Female,30,Hyderabad,Telangana,Beauty,Hair Serum,2,550,0,UPI,Mobile,Delivered,10.0
+ORD10304,2025-10-20,CUST1031,Female,54,Pune,Maharashtra,Home & Kitchen,Bedsheet Set,3,1310,5,Net Banking,Mobile,Delivered,7.0
+ORD10305,2025-05-14,CUST1051,Male,40,Mysuru,Karnataka,Electronics,Wireless Mouse,1,810,5,Cash on Delivery,Mobile,Delivered,2.0
+ORD10306,2025-09-03,CUST1021,Male,43,Mysuru,Karnataka,Fashion,T-Shirt,1,540,0,UPI,Mobile,Shipped,3.0
+ORD10307,2025-07-24,CUST1085,Male,47,Hyderabad,Telangana,Fashion,Sneakers,1,2440,10,Debit Card,Mobile,Delivered,7.0
+ORD10308,2025-08-25,CUST1056,Male,36,Nashik,Maharashtra,Home & Kitchen,Water Bottle,1,540,0,Credit Card,Mobile,Delivered,7.0
+ORD10309,2025-06-16,CUST1005,Male,30,Hyderabad,Telangana,Beauty,Face Wash,4,310,5,Debit Card,Mobile,Returned,10.0
+ORD10310,2025-04-09,CUST1060,Other,48,Pune,Maharashtra,Fashion,Jacket,1,2980,20,UPI,Mobile,Delivered,1.0
+ORD10311,2025-01-26,CUST1067,Male,40,Ahmedabad,Gujarat,Home & Kitchen,Desk Lamp,3,970,10,UPI,Mobile,Shipped,8.0
+ORD10312,2025-02-18,CUST1081,Female,20,Kolkata,West Bengal,Home & Kitchen,Mixer Grinder,1,3420,15,UPI,Desktop,Delivered,3.0
+ORD10313,2025-08-29,CUST1052,Male,24,Nashik,Maharashtra,Fashion,Jacket,1,3060,20,Cash on Delivery,Mobile,Delivered,2.0
+ORD10314,2025-04-01,CUST1023,Female,42,Mysuru,Karnataka,Beauty,Sunscreen,1,360,10,UPI,Mobile,Delivered,1.0
+ORD10315,2025-11-17,CUST1004,Male,47,Pune,Maharashtra,Fashion,T-Shirt,1,650,15,Credit Card,Mobile,Delivered,1.0
+ORD10316,2025-10-13,CUST1030,Female,56,Chennai,Tamil Nadu,Beauty,Face Wash,3,300,15,UPI,Mobile,Cancelled,
+ORD10317,2025-05-23,CUST1046,Female,52,Jaipur,Rajasthan,Books,Python Programming,1,650,10,Credit Card,Mobile,Delivered,10.0
+ORD10318,2025-03-05,CUST1140,Male,30,Jaipur,Rajasthan,Fashion,Jacket,2,3040,10,Debit Card,Desktop,Cancelled,
+ORD10319,2025-09-30,CUST1093,Male,39,Nashik,Maharashtra,Home & Kitchen,Bedsheet Set,1,1410,10,UPI,Desktop,Delivered,3.0
+ORD10320,2025-05-24,CUST1136,Male,35,Bengaluru,Karnataka,Books,SQL Fundamentals,1,570,15,Credit Card,Mobile,Shipped,5.0
+ORD10321,2025-04-12,CUST1091,Other,48,Mysuru,Karnataka,Home & Kitchen,Cookware Set,5,2420,15,Debit Card,Mobile,Returned,1.0
+ORD10322,2025-07-10,CUST1127,Female,22,Hyderabad,Telangana,Books,Business Analytics,2,720,0,UPI,Desktop,Shipped,10.0
+ORD10323,2025-01-07,CUST1001,Male,25,Kolkata,West Bengal,Electronics,Smart Watch,3,3320,10,UPI,Mobile,Delivered,4.0
+ORD10324,2025-11-20,CUST1021,Male,32,Hyderabad,Telangana,Home & Kitchen,Cookware Set,2,2460,0,Cash on Delivery,Desktop,Delivered,7.0
+ORD10325,2025-07-09,CUST1006,Male,52,Pune,Maharashtra,Fashion,Sneakers,4,2590,10,Debit Card,Mobile,Delivered,1.0
+ORD10326,2025-12-22,CUST1118,Male,55,Nashik,Maharashtra,Electronics,Keyboard,3,1260,15,UPI,Mobile,Shipped,9.0
+ORD10327,2025-05-22,CUST1064,Male,29,Chennai,Tamil Nadu,Fashion,Sneakers,1,2670,15,Credit Card,Desktop,Shipped,4.0
+ORD10328,2025-05-23,CUST1112,Female,51,Kolkata,West Bengal,Books,Machine Learning Basics,3,870,15,UPI,Mobile,Delivered,5.0
+ORD10329,2025-11-19,CUST1036,Female,36,Delhi,Delhi,Books,Machine Learning Basics,1,910,5,Net Banking,Mobile,Returned,6.0
+ORD10330,2025-03-14,CUST1054,Female,46,Chennai,Tamil Nadu,Electronics,Wireless Mouse,2,880,10,Debit Card,Mobile,Delivered,4.0
+ORD10331,2025-12-18,CUST1037,Female,29,Nashik,Maharashtra,Fashion,T-Shirt,3,630,10,Cash on Delivery,Mobile,Delivered,10.0
+ORD10332,2025-02-08,CUST1078,Female,43,Kolhapur,Maharashtra,Electronics,USB-C Hub,2,1370,20,UPI,Desktop,Returned,6.0
+ORD10333,2025-01-12,CUST1099,Female,25,Delhi,Delhi,Fashion,Sneakers,3,2440,10,UPI,Desktop,Shipped,8.0
+ORD10334,2025-04-23,CUST1115,Female,31,Ahmedabad,Gujarat,Electronics,Bluetooth Headphones,1,1980,20,UPI,Mobile,Delivered,10.0
+ORD10335,2025-09-05,CUST1038,Female,36,Kolhapur,Maharashtra,Beauty,Hair Serum,1,590,10,UPI,Mobile,Delivered,8.0
+ORD10336,2025-10-16,CUST1056,Male,31,Kolkata,West Bengal,Fashion,Jeans,1,1370,15,UPI,Mobile,Shipped,8.0
+ORD10337,2025-02-04,CUST1056,Male,58,Jaipur,Rajasthan,Electronics,Smart Watch,1,3180,10,UPI,Mobile,Delivered,3.0
+ORD10338,2025-04-20,CUST1073,Female,19,Nashik,Maharashtra,Fashion,Backpack,3,1140,10,Debit Card,Mobile,Delivered,1.0
+ORD10339,2025-09-02,CUST1133,Male,49,Kolhapur,Maharashtra,Fashion,T-Shirt,3,670,15,Cash on Delivery,Desktop,Delivered,4.0
+ORD10340,2025-12-08,CUST1025,Male,45,Jaipur,Rajasthan,Books,SQL Fundamentals,3,550,15,Cash on Delivery,Tablet,Delivered,7.0
+ORD10341,2025-10-04,CUST1032,Male,56,Pune,Maharashtra,Home & Kitchen,Water Bottle,2,470,25,UPI,Desktop,Cancelled,
+ORD10342,2025-06-19,CUST1029,Male,52,Mysuru,Karnataka,Books,SQL Fundamentals,1,580,5,Cash on Delivery,Mobile,Delivered,6.0
+ORD10343,2025-10-04,CUST1068,Male,45,Pune,Maharashtra,Electronics,Keyboard,1,1240,5,Net Banking,Mobile,Delivered,5.0
+ORD10344,2025-04-25,CUST1038,Female,36,Nashik,Maharashtra,Beauty,Sunscreen,2,390,15,Debit Card,Desktop,Delivered,8.0
+ORD10345,2025-06-21,CUST1119,Male,39,Delhi,Delhi,Beauty,Sunscreen,1,430,25,UPI,Desktop,Shipped,8.0
+ORD10346,2025-09-09,CUST1140,Male,40,Kolhapur,Maharashtra,Beauty,Sunscreen,1,420,5,UPI,Mobile,Delivered,2.0
+ORD10347,2025-07-18,CUST1098,Male,45,Hyderabad,Telangana,Electronics,Wireless Mouse,1,720,5,UPI,Mobile,Delivered,5.0
+ORD10348,2025-10-15,CUST1095,Male,28,Pune,Maharashtra,Electronics,Wireless Mouse,2,740,10,UPI,Mobile,Delivered,8.0
+ORD10349,2025-02-23,CUST1103,Male,45,Mysuru,Karnataka,Fashion,Jacket,2,2850,0,Debit Card,Mobile,Delivered,8.0
+ORD10350,2025-08-21,CUST1094,Male,36,Nashik,Maharashtra,Fashion,T-Shirt,1,600,5,Credit Card,Desktop,Cancelled,
+ORD10351,2025-10-18,CUST1054,Male,47,Jaipur,Rajasthan,Electronics,USB-C Hub,2,1550,25,Credit Card,Desktop,Delivered,7.0
+ORD10352,2025-04-14,CUST1076,Female,29,Mumbai,Maharashtra,Electronics,USB-C Hub,1,1550,5,Cash on Delivery,Mobile,Delivered,7.0
+ORD10353,2025-06-21,CUST1134,Female,47,Mumbai,Maharashtra,Electronics,USB-C Hub,4,1460,10,UPI,Mobile,Delivered,7.0
+ORD10354,2025-03-16,CUST1123,Other,23,Ahmedabad,Gujarat,Fashion,Sneakers,1,2250,25,UPI,Mobile,Delivered,4.0
+ORD10355,2025-09-18,CUST1043,Female,59,Mysuru,Karnataka,Beauty,Perfume,5,1410,20,UPI,Mobile,Delivered,9.0
+ORD10356,2025-07-10,CUST1143,Female,44,Delhi,Delhi,Home & Kitchen,Desk Lamp,1,840,5,UPI,Desktop,Cancelled,
+ORD10357,2025-07-04,CUST1101,Male,37,Hyderabad,Telangana,Home & Kitchen,Water Bottle,2,540,10,Credit Card,Desktop,Delivered,9.0
+ORD10358,2025-05-28,CUST1078,Male,34,Bengaluru,Karnataka,Fashion,Sneakers,1,2370,20,UPI,Desktop,Delivered,7.0
+ORD10359,2025-09-30,CUST1125,Female,22,Hyderabad,Telangana,Electronics,Bluetooth Headphones,2,2060,10,UPI,Mobile,Delivered,10.0
+ORD10360,2025-05-28,CUST1075,Female,33,Bengaluru,Karnataka,Electronics,Smart Watch,1,3300,10,UPI,Desktop,Delivered,1.0
+ORD10361,2025-11-09,CUST1045,Female,32,Pune,Maharashtra,Electronics,USB-C Hub,4,1580,0,Debit Card,Tablet,Shipped,10.0
+ORD10362,2025-05-04,CUST1048,Female,23,Pune,Maharashtra,Beauty,Perfume,1,1270,0,Credit Card,Mobile,Delivered,7.0
+ORD10363,2025-07-29,CUST1022,Male,48,Pune,Maharashtra,Fashion,T-Shirt,1,570,0,UPI,Mobile,Returned,2.0
+ORD10364,2025-01-20,CUST1088,Female,18,Pune,Maharashtra,Home & Kitchen,Water Bottle,1,470,10,Net Banking,Tablet,Delivered,4.0
+ORD10365,2025-11-03,CUST1049,Female,28,Mysuru,Karnataka,Beauty,Sunscreen,1,400,5,UPI,Desktop,Delivered,1.0
+ORD10366,2025-04-20,CUST1081,Female,20,Ahmedabad,Gujarat,Fashion,Jacket,1,2620,10,UPI,Mobile,Delivered,5.0
+ORD10367,2025-04-03,CUST1083,Female,52,Mumbai,Maharashtra,Beauty,Sunscreen,1,420,5,UPI,Mobile,Delivered,5.0
+ORD10368,2025-06-08,CUST1098,Male,43,Jaipur,Rajasthan,Beauty,Perfume,4,1320,5,Debit Card,Mobile,Cancelled,
+ORD10369,2025-05-24,CUST1124,Female,54,Mumbai,Maharashtra,Electronics,Smart Watch,3,3490,15,UPI,Desktop,Delivered,8.0
+ORD10370,2025-03-30,CUST1051,Male,33,Chennai,Tamil Nadu,Electronics,Smart Watch,4,3660,10,Credit Card,Desktop,Delivered,4.0
+ORD10371,2025-12-14,CUST1064,Male,52,Nashik,Maharashtra,Fashion,Jacket,2,2620,10,UPI,Desktop,Delivered,7.0
+ORD10372,2025-11-29,CUST1116,Male,34,Jaipur,Rajasthan,Home & Kitchen,Water Bottle,1,470,0,Credit Card,Mobile,Delivered,5.0
+ORD10373,2025-06-14,CUST1051,Male,29,Kolkata,West Bengal,Electronics,Smart Watch,1,3560,20,Credit Card,Mobile,Delivered,2.0
+ORD10374,2025-02-06,CUST1087,Female,53,Mysuru,Karnataka,Electronics,Wireless Mouse,1,780,10,Debit Card,Desktop,Delivered,6.0
+ORD10375,2025-08-29,CUST1071,Male,31,Chennai,Tamil Nadu,Fashion,Jacket,1,2960,15,Cash on Delivery,Mobile,Delivered,4.0
+ORD10376,2025-10-09,CUST1051,Female,51,Ahmedabad,Gujarat,Books,Data Science Handbook,2,930,5,Credit Card,Tablet,Delivered,6.0
+ORD10377,2025-05-21,CUST1092,Male,24,Bengaluru,Karnataka,Beauty,Perfume,1,1400,20,Debit Card,Mobile,Returned,1.0
+ORD10378,2025-07-05,CUST1019,Male,39,Pune,Maharashtra,Home & Kitchen,Bedsheet Set,2,1400,10,Credit Card,Mobile,Delivered,1.0
+ORD10379,2025-04-04,CUST1015,Female,47,Mysuru,Karnataka,Fashion,Jeans,1,1430,10,Credit Card,Mobile,Delivered,8.0
+ORD10380,2025-11-28,CUST1102,Female,37,Bengaluru,Karnataka,Electronics,Smart Watch,2,3360,20,Credit Card,Mobile,Delivered,1.0
+ORD10381,2025-05-28,CUST1096,Male,37,Kolkata,West Bengal,Electronics,Bluetooth Headphones,2,2240,5,Cash on Delivery,Mobile,Delivered,4.0
+ORD10382,2025-08-27,CUST1028,Female,49,Kolkata,West Bengal,Beauty,Perfume,2,1310,20,Cash on Delivery,Mobile,Cancelled,
+ORD10383,2025-03-28,CUST1013,Male,60,Mumbai,Maharashtra,Electronics,Wireless Mouse,3,770,10,UPI,Desktop,Delivered,6.0
+ORD10384,2025-01-26,CUST1121,Female,22,Pune,Maharashtra,Electronics,Keyboard,2,1380,5,UPI,Mobile,Delivered,7.0
+ORD10385,2025-01-25,CUST1068,Female,42,Delhi,Delhi,Electronics,USB-C Hub,1,1570,0,Net Banking,Desktop,Delivered,6.0
+ORD10386,2025-07-02,CUST1023,Female,42,Mumbai,Maharashtra,Electronics,Bluetooth Headphones,2,1880,10,UPI,Tablet,Delivered,9.0
+ORD10387,2025-09-16,CUST1011,Female,38,Delhi,Delhi,Electronics,Smart Watch,3,3560,15,Cash on Delivery,Desktop,Delivered,4.0
+ORD10388,2025-06-03,CUST1040,Male,31,Hyderabad,Telangana,Fashion,Sneakers,1,2690,5,UPI,Mobile,Delivered,1.0
+ORD10389,2025-11-04,CUST1005,Male,39,Ahmedabad,Gujarat,Home & Kitchen,Mixer Grinder,1,3670,20,UPI,Desktop,Delivered,10.0
+ORD10390,2025-07-01,CUST1123,Male,19,Hyderabad,Telangana,Home & Kitchen,Desk Lamp,5,900,15,Cash on Delivery,Mobile,Delivered,8.0
+ORD10391,2025-11-24,CUST1044,Male,59,Bengaluru,Karnataka,Electronics,Smart Watch,1,3620,0,Cash on Delivery,Mobile,Shipped,1.0
+ORD10392,2025-11-26,CUST1091,Female,29,Kolhapur,Maharashtra,Beauty,Hair Serum,1,620,15,Credit Card,Mobile,Returned,1.0
+ORD10393,2025-10-27,CUST1071,Male,26,Hyderabad,Telangana,Home & Kitchen,Cookware Set,1,1990,0,Credit Card,Mobile,Delivered,10.0
+ORD10394,2025-11-18,CUST1120,Female,51,Chennai,Tamil Nadu,Beauty,Face Wash,1,310,20,Cash on Delivery,Desktop,Delivered,9.0
+ORD10395,2025-01-16,CUST1093,Female,53,Jaipur,Rajasthan,Fashion,Sneakers,2,2280,15,Cash on Delivery,Desktop,Delivered,3.0
+ORD10396,2025-11-16,CUST1072,Male,47,Kolkata,West Bengal,Electronics,USB-C Hub,1,1360,10,Cash on Delivery,Mobile,Delivered,1.0
+ORD10397,2025-07-16,CUST1110,Male,60,Hyderabad,Telangana,Electronics,USB-C Hub,3,1520,20,UPI,Mobile,Delivered,8.0
+ORD10398,2025-03-29,CUST1104,Male,40,Mumbai,Maharashtra,Home & Kitchen,Bedsheet Set,2,1380,5,Credit Card,Mobile,Cancelled,
+ORD10399,2025-09-29,CUST1058,Male,38,Kolkata,West Bengal,Beauty,Moisturizer,1,500,5,UPI,Mobile,Delivered,1.0
+ORD10400,2025-03-03,CUST1110,Male,26,Kolhapur,Maharashtra,Home & Kitchen,Mixer Grinder,1,3350,5,UPI,Mobile,Delivered,2.0
+ORD10401,2025-04-21,CUST1124,Male,48,Hyderabad,Telangana,Beauty,Hair Serum,1,640,10,Debit Card,Mobile,Delivered,6.0
+ORD10402,2025-10-04,CUST1128,Male,51,Mysuru,Karnataka,Electronics,Smart Watch,2,3160,5,Credit Card,Mobile,Delivered,6.0
+ORD10403,2025-11-16,CUST1074,Female,33,Bengaluru,Karnataka,Fashion,Jacket,2,2610,5,Cash on Delivery,Mobile,Delivered,10.0
+ORD10404,2025-07-06,CUST1097,Male,25,Delhi,Delhi,Electronics,Wireless Mouse,1,820,10,UPI,Mobile,Delivered,2.0
+ORD10405,2025-04-23,CUST1121,Female,53,Kolkata,West Bengal,Electronics,Bluetooth Headphones,2,2050,20,UPI,Mobile,Cancelled,
+ORD10406,2025-02-25,CUST1132,Male,42,Mumbai,Maharashtra,Fashion,Sneakers,1,2460,10,Credit Card,Mobile,Delivered,2.0
+ORD10407,2025-11-25,CUST1100,Male,28,Kolkata,West Bengal,Books,Business Analytics,1,740,0,Cash on Delivery,Mobile,Delivered,4.0
+ORD10408,2025-09-01,CUST1027,Female,43,Nashik,Maharashtra,Fashion,Jeans,2,1680,5,Cash on Delivery,Mobile,Returned,2.0
+ORD10409,2025-02-10,CUST1099,Male,56,Mumbai,Maharashtra,Home & Kitchen,Mixer Grinder,3,3670,10,Debit Card,Desktop,Delivered,3.0
+ORD10410,2025-04-30,CUST1117,Female,50,Ahmedabad,Gujarat,Electronics,Bluetooth Headphones,2,2030,20,Net Banking,Mobile,Delivered,3.0
+ORD10411,2025-01-09,CUST1075,Male,21,Bengaluru,Karnataka,Fashion,T-Shirt,1,600,10,Credit Card,Mobile,Delivered,8.0
+ORD10412,2025-05-21,CUST1114,Female,50,Bengaluru,Karnataka,Fashion,Backpack,2,1310,0,UPI,Mobile,Delivered,6.0
+ORD10413,2025-12-24,CUST1037,Female,41,Nashik,Maharashtra,Fashion,Jacket,3,3040,15,Credit Card,Desktop,Delivered,5.0
+ORD10414,2025-09-04,CUST1116,Female,44,Kolhapur,Maharashtra,Home & Kitchen,Cookware Set,2,2220,0,Debit Card,Desktop,Delivered,7.0
+ORD10415,2025-03-10,CUST1005,Other,47,Bengaluru,Karnataka,Electronics,Wireless Mouse,1,770,25,UPI,Desktop,Delivered,5.0
+ORD10416,2025-03-27,CUST1001,Male,32,Mumbai,Maharashtra,Fashion,Jeans,2,1600,15,UPI,Desktop,Delivered,3.0
+ORD10417,2025-11-16,CUST1123,Female,42,Kolhapur,Maharashtra,Beauty,Hair Serum,3,540,10,Credit Card,Mobile,Delivered,7.0
+ORD10418,2025-06-09,CUST1128,Female,31,Pune,Maharashtra,Beauty,Hair Serum,1,600,0,Debit Card,Desktop,Delivered,9.0
+ORD10419,2025-07-17,CUST1116,Male,36,Kolkata,West Bengal,Books,SQL Fundamentals,2,600,5,Credit Card,Desktop,Delivered,10.0
+ORD10420,2025-11-14,CUST1066,Female,57,Kolhapur,Maharashtra,Electronics,Smart Watch,1,3630,20,Net Banking,Mobile,Returned,4.0
+ORD10421,2025-11-23,CUST1033,Female,22,Nashik,Maharashtra,Home & Kitchen,Desk Lamp,3,870,15,Credit Card,Mobile,Shipped,10.0
+ORD10422,2025-07-23,CUST1067,Male,30,Pune,Maharashtra,Fashion,Sneakers,4,2600,20,UPI,Mobile,Delivered,3.0
+ORD10423,2025-03-07,CUST1040,Female,24,Nashik,Maharashtra,Books,Machine Learning Basics,1,860,15,UPI,Mobile,Delivered,5.0
+ORD10424,2025-07-19,CUST1031,Female,18,Kolhapur,Maharashtra,Home & Kitchen,Mixer Grinder,1,3170,25,Cash on Delivery,Mobile,Delivered,5.0
+ORD10425,2025-07-20,CUST1121,Female,47,Mysuru,Karnataka,Fashion,Jacket,1,3050,20,UPI,Mobile,Shipped,2.0
+ORD10426,2025-05-29,CUST1069,Female,36,Delhi,Delhi,Electronics,Bluetooth Headphones,1,2160,5,Cash on Delivery,Mobile,Cancelled,
+ORD10427,2025-04-22,CUST1129,Male,30,Mysuru,Karnataka,Electronics,Smart Watch,1,3230,0,UPI,Desktop,Delivered,8.0
+ORD10428,2025-10-05,CUST1117,Female,60,Bengaluru,Karnataka,Electronics,Keyboard,1,1300,20,Debit Card,Mobile,Delivered,8.0
+ORD10429,2025-11-08,CUST1058,Female,46,Jaipur,Rajasthan,Books,Data Science Handbook,1,860,15,Net Banking,Mobile,Delivered,8.0
+ORD10430,2025-02-18,CUST1122,Female,21,Nashik,Maharashtra,Fashion,Jeans,1,1460,15,UPI,Mobile,Delivered,5.0
+ORD10431,2025-03-12,CUST1064,Male,43,Mumbai,Maharashtra,Home & Kitchen,Cookware Set,1,2200,10,UPI,Mobile,Delivered,8.0
+ORD10432,2025-10-21,CUST1009,Female,44,Delhi,Delhi,Fashion,T-Shirt,1,660,5,UPI,Desktop,Delivered,4.0
+ORD10433,2025-01-19,CUST1044,Female,45,Kolhapur,Maharashtra,Home & Kitchen,Desk Lamp,1,960,5,UPI,Mobile,Delivered,6.0
+ORD10434,2025-11-14,CUST1139,Male,26,Bengaluru,Karnataka,Home & Kitchen,Bedsheet Set,1,1310,20,Credit Card,Mobile,Delivered,7.0
+ORD10435,2025-12-07,CUST1130,Male,39,Ahmedabad,Gujarat,Electronics,Keyboard,2,1290,5,Debit Card,Mobile,Delivered,8.0
+ORD10436,2025-08-24,CUST1098,Female,18,Mumbai,Maharashtra,Home & Kitchen,Water Bottle,1,460,10,UPI,Mobile,Delivered,8.0
+ORD10437,2025-12-31,CUST1033,Male,43,Chennai,Tamil Nadu,Fashion,Backpack,3,1160,15,UPI,Desktop,Cancelled,
+ORD10438,2025-12-06,CUST1144,Female,28,Mumbai,Maharashtra,Fashion,Jacket,1,2810,20,Debit Card,Mobile,Delivered,2.0
+ORD10439,2025-06-22,CUST1123,Male,21,Mumbai,Maharashtra,Electronics,Smart Watch,2,3480,10,Credit Card,Desktop,Delivered,5.0
+ORD10440,2025-01-11,CUST1003,Female,49,Kolkata,West Bengal,Fashion,Jeans,2,1530,15,UPI,Mobile,Delivered,6.0
+ORD10441,2025-11-02,CUST1027,Female,54,Bengaluru,Karnataka,Home & Kitchen,Cookware Set,4,2270,5,Debit Card,Desktop,Delivered,8.0
+ORD10442,2025-05-27,CUST1002,Female,53,Jaipur,Rajasthan,Fashion,Backpack,3,1190,5,Credit Card,Mobile,Delivered,2.0
+ORD10443,2025-06-06,CUST1021,Male,19,Pune,Maharashtra,Fashion,Sneakers,2,2690,0,UPI,Desktop,Delivered,3.0
+ORD10444,2025-07-21,CUST1042,Male,23,Chennai,Tamil Nadu,Fashion,Backpack,1,1280,15,UPI,Mobile,Delivered,9.0
+ORD10445,2025-05-08,CUST1066,Female,40,Mysuru,Karnataka,Electronics,Bluetooth Headphones,2,2030,10,UPI,Desktop,Delivered,7.0
+ORD10446,2025-12-04,CUST1090,Male,33,Bengaluru,Karnataka,Fashion,Jacket,3,3040,0,Debit Card,Mobile,Delivered,4.0
+ORD10447,2025-06-22,CUST1067,Female,47,Kolhapur,Maharashtra,Beauty,Moisturizer,2,470,10,Cash on Delivery,Desktop,Delivered,7.0
+ORD10448,2025-11-19,CUST1132,Male,60,Nashik,Maharashtra,Fashion,Backpack,3,1110,15,UPI,Mobile,Delivered,6.0
+ORD10449,2025-11-15,CUST1049,Male,34,Bengaluru,Karnataka,Fashion,T-Shirt,2,660,10,Credit Card,Mobile,Cancelled,
+ORD10450,2025-11-18,CUST1029,Female,32,Hyderabad,Telangana,Fashion,Backpack,2,1270,5,Debit Card,Mobile,Delivered,7.0
+ORD10451,2025-08-19,CUST1118,Male,33,Mysuru,Karnataka,Electronics,USB-C Hub,2,1410,20,UPI,Mobile,Delivered,7.0
+ORD10452,2025-10-20,CUST1072,Male,51,Hyderabad,Telangana,Home & Kitchen,Cookware Set,2,2090,15,UPI,Tablet,Delivered,7.0
+ORD10453,2025-11-10,CUST1013,Male,33,Mysuru,Karnataka,Electronics,Bluetooth Headphones,1,1870,10,UPI,Mobile,Delivered,4.0
+ORD10454,2025-04-27,CUST1093,Male,44,Mumbai,Maharashtra,Fashion,T-Shirt,1,580,20,Debit Card,Mobile,Delivered,1.0
+ORD10455,2025-10-24,CUST1017,Female,57,Jaipur,Rajasthan,Electronics,Smart Watch,1,3270,5,UPI,Mobile,Cancelled,
+ORD10456,2025-06-15,CUST1002,Male,29,Kolkata,West Bengal,Electronics,Bluetooth Headphones,1,2060,5,UPI,Mobile,Delivered,8.0
+ORD10457,2025-07-09,CUST1100,Male,45,Chennai,Tamil Nadu,Fashion,Sneakers,1,2490,15,Debit Card,Desktop,Delivered,2.0
+ORD10458,2025-01-29,CUST1031,Male,50,Kolhapur,Maharashtra,Fashion,Jeans,1,1520,10,Debit Card,Mobile,Delivered,2.0
+ORD10459,2025-06-20,CUST1095,Male,32,Ahmedabad,Gujarat,Beauty,Moisturizer,1,480,10,UPI,Mobile,Shipped,7.0
+ORD10460,2025-04-23,CUST1093,Female,33,Mumbai,Maharashtra,Books,Python Programming,1,710,15,UPI,Mobile,Delivered,9.0
+ORD10461,2025-02-25,CUST1150,Female,52,Bengaluru,Karnataka,Fashion,Sneakers,1,2790,5,Credit Card,Mobile,Delivered,9.0
+ORD10462,2025-01-21,CUST1083,Male,60,Jaipur,Rajasthan,Electronics,Smart Watch,1,3280,0,UPI,Mobile,Delivered,7.0
+ORD10463,2025-01-16,CUST1054,Female,28,Hyderabad,Telangana,Beauty,Moisturizer,1,490,10,Credit Card,Tablet,Delivered,6.0
+ORD10464,2025-02-08,CUST1053,Male,54,Mysuru,Karnataka,Electronics,Bluetooth Headphones,2,1980,0,Net Banking,Mobile,Delivered,2.0
+ORD10465,2025-10-31,CUST1044,Female,18,Bengaluru,Karnataka,Books,Machine Learning Basics,1,880,25,Credit Card,Desktop,Cancelled,
+ORD10466,2025-10-30,CUST1035,Female,42,Chennai,Tamil Nadu,Home & Kitchen,Desk Lamp,1,930,20,Credit Card,Mobile,Shipped,9.0
+ORD10467,2025-11-02,CUST1064,Male,44,Delhi,Delhi,Fashion,Jeans,4,1390,20,Debit Card,Desktop,Delivered,10.0
+ORD10468,2025-08-16,CUST1016,Male,36,Delhi,Delhi,Fashion,T-Shirt,2,540,10,UPI,Desktop,Delivered,6.0
+ORD10469,2025-03-05,CUST1050,Male,38,Kolkata,West Bengal,Fashion,Jacket,2,2550,0,UPI,Desktop,Delivered,8.0
+ORD10470,2025-04-27,CUST1039,Male,32,Hyderabad,Telangana,Home & Kitchen,Desk Lamp,3,900,20,UPI,Mobile,Cancelled,
+ORD10471,2025-02-07,CUST1010,Female,36,Mysuru,Karnataka,Electronics,Keyboard,2,1300,5,Net Banking,Desktop,Delivered,4.0
+ORD10472,2025-04-23,CUST1111,Female,30,Bengaluru,Karnataka,Electronics,Keyboard,1,1260,15,Debit Card,Desktop,Delivered,8.0
+ORD10473,2025-04-01,CUST1029,Female,18,Kolhapur,Maharashtra,Electronics,USB-C Hub,2,1570,10,UPI,Mobile,Delivered,6.0
+ORD10474,2025-09-24,CUST1080,Male,31,Ahmedabad,Gujarat,Electronics,Wireless Mouse,2,840,0,Debit Card,Desktop,Delivered,6.0
+ORD10475,2025-10-01,CUST1113,Male,60,Mysuru,Karnataka,Beauty,Perfume,1,1220,10,UPI,Mobile,Delivered,3.0
+ORD10476,2025-09-29,CUST1011,Female,55,Kolkata,West Bengal,Electronics,Bluetooth Headphones,4,2200,10,Credit Card,Mobile,Delivered,3.0
+ORD10477,2025-06-30,CUST1016,Male,55,Nashik,Maharashtra,Electronics,Bluetooth Headphones,1,2010,10,UPI,Mobile,Delivered,1.0
+ORD10478,2025-01-07,CUST1138,Female,32,Kolhapur,Maharashtra,Electronics,Wireless Mouse,2,830,5,UPI,Mobile,Shipped,5.0
+ORD10479,2025-02-09,CUST1046,Female,60,Pune,Maharashtra,Home & Kitchen,Water Bottle,2,510,5,UPI,Desktop,Delivered,5.0
+ORD10480,2025-01-15,CUST1121,Male,43,Mumbai,Maharashtra,Fashion,Backpack,2,1190,10,UPI,Mobile,Delivered,9.0
+ORD10481,2025-11-01,CUST1056,Female,49,Pune,Maharashtra,Home & Kitchen,Bedsheet Set,3,1430,10,Net Banking,Desktop,Cancelled,
+ORD10482,2025-11-10,CUST1148,Male,50,Ahmedabad,Gujarat,Books,Data Science Handbook,2,800,15,Net Banking,Mobile,Delivered,10.0
+ORD10483,2025-03-14,CUST1027,Male,51,Kolkata,West Bengal,Fashion,Jacket,1,2890,5,Credit Card,Desktop,Delivered,4.0
+ORD10484,2025-08-01,CUST1097,Female,28,Kolkata,West Bengal,Books,SQL Fundamentals,1,560,10,Debit Card,Mobile,Returned,2.0
+ORD10485,2025-12-31,CUST1145,Female,25,Mumbai,Maharashtra,Home & Kitchen,Mixer Grinder,1,3150,5,Debit Card,Mobile,Delivered,2.0
+ORD10486,2025-12-02,CUST1115,Female,32,Mumbai,Maharashtra,Electronics,Bluetooth Headphones,2,2180,0,UPI,Mobile,Delivered,10.0
+ORD10487,2025-06-09,CUST1088,Male,50,Jaipur,Rajasthan,Beauty,Perfume,1,1220,5,Cash on Delivery,Desktop,Delivered,8.0
+ORD10488,2025-04-12,CUST1105,Male,19,Kolhapur,Maharashtra,Books,SQL Fundamentals,2,530,0,Debit Card,Desktop,Delivered,2.0
+ORD10489,2025-11-30,CUST1080,Male,46,Mysuru,Karnataka,Electronics,USB-C Hub,4,1660,10,Credit Card,Mobile,Delivered,3.0
+ORD10490,2025-01-29,CUST1120,Male,56,Mumbai,Maharashtra,Home & Kitchen,Cookware Set,4,2190,15,Cash on Delivery,Mobile,Delivered,6.0
+ORD10491,2025-01-12,CUST1011,Male,45,Jaipur,Rajasthan,Beauty,Face Wash,1,320,5,Cash on Delivery,Mobile,Delivered,9.0
+ORD10492,2025-03-10,CUST1009,Female,51,Kolkata,West Bengal,Books,SQL Fundamentals,1,550,20,Credit Card,Mobile,Delivered,9.0
+ORD10493,2025-06-08,CUST1047,Female,31,Pune,Maharashtra,Fashion,Jacket,2,2540,15,UPI,Mobile,Delivered,8.0
+ORD10494,2025-09-24,CUST1024,Female,25,Bengaluru,Karnataka,Home & Kitchen,Mixer Grinder,3,3160,15,UPI,Mobile,Delivered,8.0
+ORD10495,2025-01-12,CUST1069,Female,24,Bengaluru,Karnataka,Fashion,Backpack,1,1210,15,UPI,Desktop,Returned,2.0
+ORD10496,2025-10-26,CUST1023,Female,43,Nashik,Maharashtra,Beauty,Perfume,1,1360,10,Debit Card,Mobile,Cancelled,
+ORD10497,2025-10-05,CUST1024,Female,34,Kolhapur,Maharashtra,Books,Business Analytics,3,770,25,UPI,Desktop,Cancelled,
+ORD10498,2025-07-16,CUST1010,Male,18,Delhi,Delhi,Fashion,Jacket,2,2630,20,Credit Card,Mobile,Delivered,1.0
+ORD10499,2025-01-24,CUST1095,Female,22,Pune,Maharashtra,Electronics,USB-C Hub,2,1370,15,Cash on Delivery,Mobile,Delivered,10.0
+ORD10500,2025-08-19,CUST1091,Female,58,Bengaluru,Karnataka,Electronics,Smart Watch,2,3250,5,Credit Card,Mobile,Delivered,7.0
+ORD10501,2025-01-01,CUST1141,Male,33,Pune,Maharashtra,Electronics,Keyboard,4,1420,0,Credit Card,Desktop,Delivered,6.0
+ORD10502,2025-03-28,CUST1070,Female,54,Ahmedabad,Gujarat,Home & Kitchen,Water Bottle,4,480,0,UPI,Mobile,Delivered,7.0
+ORD10503,2025-08-17,CUST1080,Female,33,Mysuru,Karnataka,Electronics,Smart Watch,1,3750,10,UPI,Mobile,Shipped,1.0
+ORD10504,2025-02-10,CUST1094,Female,25,Bengaluru,Karnataka,Fashion,Sneakers,1,2560,10,UPI,Mobile,Returned,5.0
+ORD10505,2025-12-01,CUST1021,Male,26,Ahmedabad,Gujarat,Fashion,Backpack,3,1170,20,Credit Card,Mobile,Delivered,5.0
+ORD10506,2025-04-19,CUST1072,Female,33,Mysuru,Karnataka,Books,Machine Learning Basics,4,920,10,Debit Card,Mobile,Delivered,6.0
+ORD10507,2025-08-15,CUST1021,Female,37,Delhi,Delhi,Beauty,Moisturizer,1,490,0,Debit Card,Desktop,Delivered,9.0
+ORD10508,2025-09-02,CUST1039,Female,57,Bengaluru,Karnataka,Fashion,Jeans,1,1410,20,UPI,Mobile,Delivered,9.0
+ORD10509,2025-11-17,CUST1122,Male,18,Hyderabad,Telangana,Electronics,Wireless Mouse,3,780,0,Net Banking,Mobile,Delivered,3.0
+ORD10510,2025-09-12,CUST1090,Male,31,Mysuru,Karnataka,Books,Machine Learning Basics,2,1000,10,UPI,Mobile,Delivered,10.0
+ORD10511,2025-10-16,CUST1087,Male,18,Chennai,Tamil Nadu,Fashion,Backpack,2,1320,10,Credit Card,Mobile,Delivered,10.0
+ORD10512,2025-11-24,CUST1080,Male,41,Nashik,Maharashtra,Electronics,Smart Watch,1,3610,10,Debit Card,Mobile,Cancelled,
+ORD10513,2025-06-09,CUST1095,Female,24,Nashik,Maharashtra,Books,SQL Fundamentals,3,570,0,Credit Card,Mobile,Delivered,5.0
+ORD10514,2025-11-17,CUST1092,Male,44,Chennai,Tamil Nadu,Home & Kitchen,Mixer Grinder,1,3190,10,UPI,Mobile,Delivered,8.0
+ORD10515,2025-07-07,CUST1040,Male,39,Pune,Maharashtra,Electronics,Keyboard,2,1280,15,Cash on Delivery,Mobile,Delivered,1.0
+ORD10516,2025-10-28,CUST1013,Female,30,Kolhapur,Maharashtra,Home & Kitchen,Cookware Set,3,2190,10,Credit Card,Mobile,Delivered,2.0
+ORD10517,2025-02-27,CUST1020,Male,49,Ahmedabad,Gujarat,Electronics,USB-C Hub,1,1520,0,UPI,Desktop,Shipped,5.0
+ORD10518,2025-09-10,CUST1125,Male,43,Ahmedabad,Gujarat,Electronics,Smart Watch,1,3570,10,Cash on Delivery,Mobile,Delivered,9.0
+ORD10519,2025-11-03,CUST1131,Female,55,Jaipur,Rajasthan,Home & Kitchen,Water Bottle,2,500,0,UPI,Mobile,Delivered,2.0
+ORD10520,2025-02-01,CUST1016,Male,41,Ahmedabad,Gujarat,Books,Python Programming,2,630,0,Cash on Delivery,Desktop,Delivered,9.0
+ORD10521,2025-11-01,CUST1010,Male,46,Jaipur,Rajasthan,Electronics,Bluetooth Headphones,1,2200,20,UPI,Mobile,Delivered,6.0
+ORD10522,2025-12-18,CUST1103,Female,35,Hyderabad,Telangana,Books,Machine Learning Basics,3,1010,0,UPI,Desktop,Returned,2.0
+ORD10523,2025-12-30,CUST1121,Male,51,Mumbai,Maharashtra,Electronics,Bluetooth Headphones,1,2200,5,UPI,Desktop,Cancelled,
+ORD10524,2025-11-23,CUST1074,Male,58,Jaipur,Rajasthan,Home & Kitchen,Desk Lamp,2,990,10,Debit Card,Mobile,Delivered,9.0
+ORD10525,2025-09-06,CUST1001,Male,25,Bengaluru,Karnataka,Beauty,Perfume,4,1450,0,Credit Card,Desktop,Delivered,4.0
+ORD10526,2025-08-11,CUST1113,Female,39,Nashik,Maharashtra,Electronics,USB-C Hub,1,1380,20,Debit Card,Desktop,Delivered,9.0
+ORD10527,2025-05-11,CUST1097,Male,33,Kolkata,West Bengal,Fashion,Sneakers,3,2730,5,Credit Card,Mobile,Delivered,4.0
+ORD10528,2025-07-20,CUST1131,Other,21,Delhi,Delhi,Home & Kitchen,Mixer Grinder,5,3310,20,UPI,Desktop,Delivered,9.0
+ORD10529,2025-10-24,CUST1114,Male,53,Jaipur,Rajasthan,Books,Machine Learning Basics,1,830,15,Debit Card,Mobile,Delivered,7.0
+ORD10530,2025-05-25,CUST1120,Male,44,Hyderabad,Telangana,Home & Kitchen,Cookware Set,2,2230,15,Debit Card,Desktop,Delivered,4.0
+ORD10531,2025-07-07,CUST1097,Male,47,Jaipur,Rajasthan,Books,Python Programming,2,700,5,UPI,Mobile,Delivered,4.0
+ORD10532,2025-11-05,CUST1018,Female,25,Nashik,Maharashtra,Home & Kitchen,Bedsheet Set,1,1370,5,Credit Card,Desktop,Delivered,4.0
+ORD10533,2025-05-02,CUST1094,Female,41,Jaipur,Rajasthan,Fashion,Backpack,3,1210,10,UPI,Mobile,Delivered,10.0
+ORD10534,2025-07-27,CUST1016,Male,56,Chennai,Tamil Nadu,Fashion,Jeans,1,1380,15,Net Banking,Desktop,Delivered,2.0
+ORD10535,2025-01-16,CUST1127,Male,43,Mysuru,Karnataka,Electronics,Wireless Mouse,2,760,10,UPI,Mobile,Shipped,7.0
+ORD10536,2025-05-02,CUST1071,Female,48,Hyderabad,Telangana,Home & Kitchen,Desk Lamp,1,940,5,UPI,Mobile,Shipped,1.0
+ORD10537,2025-08-10,CUST1004,Female,48,Hyderabad,Telangana,Fashion,T-Shirt,1,570,15,Net Banking,Mobile,Delivered,4.0
+ORD10538,2025-02-27,CUST1145,Male,21,Mysuru,Karnataka,Electronics,Wireless Mouse,2,810,20,UPI,Desktop,Shipped,3.0
+ORD10539,2025-07-13,CUST1031,Female,53,Mysuru,Karnataka,Books,Python Programming,1,700,10,Cash on Delivery,Mobile,Delivered,2.0
+ORD10540,2025-02-18,CUST1086,Male,22,Jaipur,Rajasthan,Fashion,Backpack,1,1150,10,Cash on Delivery,Desktop,Returned,8.0
+ORD10541,2025-06-19,CUST1021,Female,50,Hyderabad,Telangana,Fashion,Jacket,2,2620,15,Cash on Delivery,Desktop,Delivered,3.0
+ORD10542,2025-04-01,CUST1090,Female,28,Chennai,Tamil Nadu,Beauty,Face Wash,2,280,10,Debit Card,Desktop,Delivered,3.0
+ORD10543,2025-02-23,CUST1134,Female,19,Jaipur,Rajasthan,Home & Kitchen,Desk Lamp,1,940,10,Debit Card,Mobile,Shipped,3.0
+ORD10544,2025-01-17,CUST1032,Male,45,Jaipur,Rajasthan,Fashion,Sneakers,1,2620,5,UPI,Mobile,Delivered,10.0
+ORD10545,2025-09-11,CUST1012,Female,51,Kolkata,West Bengal,Fashion,Sneakers,2,2690,10,UPI,Mobile,Delivered,5.0
+ORD10546,2025-03-22,CUST1055,Female,32,Delhi,Delhi,Beauty,Hair Serum,2,610,10,Cash on Delivery,Mobile,Delivered,7.0
+ORD10547,2025-01-16,CUST1081,Male,58,Hyderabad,Telangana,Fashion,Backpack,1,1260,25,Cash on Delivery,Mobile,Delivered,1.0
+ORD10548,2025-10-25,CUST1054,Female,53,Kolkata,West Bengal,Home & Kitchen,Water Bottle,1,510,0,UPI,Mobile,Shipped,7.0
+ORD10549,2025-10-13,CUST1058,Male,50,Bengaluru,Karnataka,Books,SQL Fundamentals,1,570,0,UPI,Mobile,Shipped,5.0
+ORD10550,2025-12-13,CUST1078,Female,56,Delhi,Delhi,Books,Machine Learning Basics,3,980,20,UPI,Mobile,Returned,6.0
+ORD10551,2025-05-15,CUST1039,Female,23,Mysuru,Karnataka,Electronics,Keyboard,5,1420,20,UPI,Mobile,Delivered,9.0
+ORD10552,2025-01-03,CUST1124,Male,60,Jaipur,Rajasthan,Fashion,Sneakers,1,2470,0,UPI,Mobile,Delivered,8.0
+ORD10553,2025-11-06,CUST1040,Female,19,Mumbai,Maharashtra,Home & Kitchen,Bedsheet Set,1,1330,15,Cash on Delivery,Mobile,Delivered,9.0
+ORD10554,2025-05-27,CUST1144,Male,55,Kolkata,West Bengal,Electronics,Smart Watch,1,3370,0,Cash on Delivery,Mobile,Delivered,5.0
+ORD10555,2025-10-23,CUST1106,Female,44,Pune,Maharashtra,Electronics,Wireless Mouse,1,870,5,UPI,Mobile,Delivered,7.0
+ORD10556,2025-10-20,CUST1017,Female,28,Delhi,Delhi,Electronics,Wireless Mouse,2,730,0,Debit Card,Mobile,Delivered,2.0
+ORD10557,2025-01-24,CUST1004,Female,45,Mysuru,Karnataka,Fashion,Jacket,2,2640,20,Cash on Delivery,Mobile,Delivered,9.0
+ORD10558,2025-02-17,CUST1141,Female,43,Mumbai,Maharashtra,Beauty,Hair Serum,1,570,25,Credit Card,Desktop,Delivered,5.0
+ORD10559,2025-11-12,CUST1035,Female,20,Hyderabad,Telangana,Electronics,Bluetooth Headphones,2,1950,0,UPI,Mobile,Delivered,10.0
+ORD10560,2025-02-12,CUST1050,Male,45,Mumbai,Maharashtra,Home & Kitchen,Mixer Grinder,1,3210,5,Net Banking,Mobile,Delivered,9.0
+ORD10561,2025-03-11,CUST1118,Male,22,Delhi,Delhi,Fashion,T-Shirt,2,620,15,UPI,Desktop,Delivered,9.0
+ORD10562,2025-09-21,CUST1141,Female,30,Nashik,Maharashtra,Books,SQL Fundamentals,1,550,0,UPI,Desktop,Delivered,2.0
+ORD10563,2025-05-05,CUST1042,Male,56,Kolkata,West Bengal,Home & Kitchen,Desk Lamp,2,900,5,Debit Card,Tablet,Delivered,4.0
+ORD10564,2025-06-06,CUST1034,Male,60,Jaipur,Rajasthan,Fashion,Sneakers,1,2450,10,UPI,Mobile,Delivered,4.0
+ORD10565,2025-03-14,CUST1004,Female,48,Delhi,Delhi,Home & Kitchen,Cookware Set,2,2270,20,UPI,Mobile,Delivered,6.0
+ORD10566,2025-06-01,CUST1091,Female,24,Pune,Maharashtra,Electronics,Smart Watch,5,3540,10,Credit Card,Mobile,Shipped,3.0
+ORD10567,2025-05-25,CUST1139,Male,19,Bengaluru,Karnataka,Home & Kitchen,Mixer Grinder,1,3510,10,Debit Card,Mobile,Delivered,3.0
+ORD10568,2025-09-11,CUST1081,Female,36,Bengaluru,Karnataka,Home & Kitchen,Mixer Grinder,1,3380,0,Credit Card,Mobile,Delivered,9.0
+ORD10569,2025-06-15,CUST1070,Male,57,Kolhapur,Maharashtra,Fashion,Sneakers,3,2370,5,UPI,Mobile,Delivered,9.0
+ORD10570,2025-07-26,CUST1004,Female,25,Mysuru,Karnataka,Books,SQL Fundamentals,3,520,0,Net Banking,Tablet,Delivered,4.0
+ORD10571,2025-11-01,CUST1070,Female,36,Kolhapur,Maharashtra,Fashion,Backpack,4,1320,15,UPI,Mobile,Delivered,8.0
+ORD10572,2025-02-20,CUST1068,Female,48,Mysuru,Karnataka,Beauty,Moisturizer,3,460,15,UPI,Mobile,Delivered,9.0
+ORD10573,2025-08-05,CUST1011,Male,19,Chennai,Tamil Nadu,Electronics,Smart Watch,1,3650,15,UPI,Desktop,Delivered,7.0
+ORD10574,2025-02-01,CUST1030,Male,42,Mysuru,Karnataka,Fashion,Jeans,4,1460,20,Debit Card,Desktop,Shipped,9.0
+ORD10575,2025-02-18,CUST1048,Male,52,Chennai,Tamil Nadu,Beauty,Hair Serum,1,670,5,Credit Card,Mobile,Shipped,7.0
+ORD10576,2025-02-02,CUST1068,Female,54,Ahmedabad,Gujarat,Books,Python Programming,2,610,20,Net Banking,Mobile,Delivered,2.0
+ORD10577,2025-07-13,CUST1133,Male,39,Mumbai,Maharashtra,Fashion,Backpack,1,1180,20,UPI,Mobile,Delivered,4.0
+ORD10578,2025-07-31,CUST1011,Female,28,Delhi,Delhi,Books,Python Programming,4,660,10,Debit Card,Mobile,Delivered,3.0
+ORD10579,2025-02-25,CUST1080,Male,55,Mysuru,Karnataka,Fashion,Sneakers,3,2500,5,Debit Card,Tablet,Delivered,5.0
+ORD10580,2025-09-09,CUST1094,Male,57,Delhi,Delhi,Fashion,Backpack,1,1150,10,UPI,Desktop,Delivered,2.0
+ORD10581,2025-05-08,CUST1138,Female,40,Hyderabad,Telangana,Fashion,Sneakers,3,2450,10,UPI,Mobile,Delivered,2.0
+ORD10582,2025-01-19,CUST1049,Female,48,Nashik,Maharashtra,Beauty,Perfume,1,1250,20,UPI,Mobile,Returned,6.0
+ORD10583,2025-08-29,CUST1092,Male,25,Bengaluru,Karnataka,Beauty,Perfume,1,1210,25,UPI,Mobile,Delivered,6.0
+ORD10584,2025-02-18,CUST1010,Male,50,Kolhapur,Maharashtra,Fashion,Backpack,1,1230,15,UPI,Mobile,Delivered,2.0
+ORD10585,2025-03-13,CUST1096,Female,59,Pune,Maharashtra,Home & Kitchen,Mixer Grinder,2,3120,0,Debit Card,Mobile,Delivered,5.0
+ORD10586,2025-02-27,CUST1048,Male,26,Kolkata,West Bengal,Home & Kitchen,Cookware Set,2,2140,10,Debit Card,Desktop,Delivered,3.0
+ORD10587,2025-02-11,CUST1020,Female,38,Nashik,Maharashtra,Electronics,Wireless Mouse,1,800,0,Cash on Delivery,Mobile,Delivered,7.0
+ORD10588,2025-04-25,CUST1037,Male,42,Ahmedabad,Gujarat,Fashion,Jeans,4,1630,15,UPI,Mobile,Shipped,3.0
+ORD10589,2025-09-07,CUST1017,Female,30,Mumbai,Maharashtra,Fashion,Backpack,2,1150,15,Debit Card,Mobile,Delivered,1.0
+ORD10590,2025-09-18,CUST1024,Male,49,Pune,Maharashtra,Home & Kitchen,Desk Lamp,1,920,20,UPI,Desktop,Delivered,7.0
+ORD10591,2025-05-27,CUST1115,Male,60,Jaipur,Rajasthan,Books,Machine Learning Basics,1,820,15,Credit Card,Mobile,Delivered,5.0
+ORD10592,2025-06-19,CUST1120,Other,49,Pune,Maharashtra,Books,Data Science Handbook,3,810,15,UPI,Tablet,Shipped,4.0
+ORD10593,2025-11-06,CUST1049,Female,54,Nashik,Maharashtra,Home & Kitchen,Water Bottle,1,500,10,Debit Card,Desktop,Delivered,1.0
+ORD10594,2025-11-17,CUST1030,Male,19,Hyderabad,Telangana,Home & Kitchen,Water Bottle,1,510,10,Cash on Delivery,Mobile,Delivered,8.0
+ORD10595,2025-02-24,CUST1096,Male,49,Kolhapur,Maharashtra,Books,Python Programming,1,630,25,Credit Card,Mobile,Delivered,10.0
+ORD10596,2025-12-31,CUST1041,Male,19,Pune,Maharashtra,Fashion,Jeans,1,1440,25,Debit Card,Mobile,Delivered,6.0
+ORD10597,2025-02-14,CUST1006,Male,39,Mysuru,Karnataka,Electronics,Smart Watch,3,3340,20,Credit Card,Mobile,Delivered,1.0
+ORD10598,2025-07-24,CUST1142,Male,30,Mumbai,Maharashtra,Electronics,Keyboard,1,1410,0,UPI,Mobile,Delivered,5.0
+ORD10599,2025-11-16,CUST1020,Female,37,Chennai,Tamil Nadu,Electronics,Keyboard,1,1440,10,Debit Card,Mobile,Delivered,8.0
+ORD10600,2025-11-24,CUST1005,Male,40,Jaipur,Rajasthan,Home & Kitchen,Bedsheet Set,2,1290,10,Credit Card,Desktop,Delivered,5.0
